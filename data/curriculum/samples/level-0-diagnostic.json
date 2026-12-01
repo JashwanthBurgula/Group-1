@@ -1,0 +1,325 @@
+{
+  "documentType": "sunny_lesson",
+  "schemaVersion": "1.0.0",
+  "lessonId": "L0-LES-01",
+  "levelId": "L0",
+  "title": {
+    "en": "Exam Anatomy, 4-Layer Study Method & Baseline Diagnostic",
+    "te": "పరీక్షా నిర్మాణం, 4-దశల అధ్యయన పద్ధతి & ప్రాథమిక పరీక్ష",
+    "translationStatus": "draft"
+  },
+  "officialUnitRefs": ["G1-PRE-08", "G1-PRE-10", "G1-PRE-13"],
+  "sources": [
+    {
+      "id": "SRC-TGPSC-G1-PDF",
+      "sourceType": "tgpsc_official_pdf",
+      "citation": "TGPSC Group-I Services Scheme and Syllabus (Official PDF, Pages 1–11)",
+      "url": "https://www.tgpsc.gov.in",
+      "reviewStatus": "human_verified"
+    },
+    {
+      "id": "SRC-TGPSC-G2-PDF",
+      "sourceType": "tgpsc_official_pdf",
+      "citation": "TGPSC Group-II Services Scheme and Syllabus (Official PDF, Pages 1–7)",
+      "url": "https://www.tgpsc.gov.in",
+      "reviewStatus": "human_verified"
+    }
+  ],
+  "reviewStatus": "human_verified",
+  "sunnyAssist": {
+    "plainSummary": {
+      "en": "Group-I has a 150-mark objective Prelims for screening, a 150-mark qualifying English paper, and 6 descriptive Mains papers worth 900 marks. Because Mains covers the same topics as Prelims in deeper detail, studying Telangana Movement first gives you an immediate edge across both Group-I and Group-II.",
+      "te": "గ్రూప్-1 లో 150 మార్కుల ప్రిలిమ్స్ (స్క్రీనింగ్), 150 మార్కుల క్వాలిఫైయింగ్ ఇంగ్లీష్, మరియు 900 మార్కుల 6 మెయిన్స్ పేపర్లు ఉంటాయి. ముందుగా తెలంగాణ ఉద్యమాన్ని చదవడం వల్ల ప్రిలిమ్స్ మరియు మెయిన్స్ రెండింటిలోనూ బలమైన ఆధిక్యం లభిస్తుంది.",
+      "translationStatus": "draft"
+    },
+    "ragChunks": [
+      {
+        "chunkId": "L0-C1",
+        "keywords": ["marks", "prelims", "mains", "total", "900", "interview", "pattern"],
+        "content": {
+          "en": "Per the official TGPSC Group-I Scheme PDF, Prelims is 150 objective questions for 150 marks (2.5 hours) used only for short-listing. Mains has General English (Qualifying, X Class standard, 150 marks) plus six compulsory papers (Papers I to VI, 150 marks each) totaling 900 merit marks. No Interview stage is listed in the uploaded official scheme PDF.",
+          "te": "అధికారిక TGPSC గ్రూప్-1 పథకం ప్రకారం ప్రిలిమ్స్ 150 మార్కులు (స్క్రీనింగ్ మాత్రమే), జనరల్ ఇంగ్లీష్ క్వాలిఫైయింగ్ (150 మార్కులు, 10వ తరగతి స్థాయి), మరియు 6 మెయిన్స్ పేపర్లు మొత్తం 900 మార్కులకు ఉంటాయి.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-TGPSC-G1-PDF"
+      },
+      {
+        "chunkId": "L0-C2",
+        "keywords": ["group 2", "overlap", "paper 6", "telangana movement", "why first"],
+        "content": {
+          "en": "Group-I Paper VI (Telangana Movement and State Formation) matches Group-II Paper IV almost word for word across all three eras (1948-1970, 1971-1990, 1991-2014). Studying it first covers 150 Mains marks and feeds Telangana-specific questions in Prelims and Papers II, III, and IV.",
+          "te": "గ్రూప్-1 పేపర్ VI (తెలంగాణ ఉద్యమం) మరియు గ్రూప్-2 పేపర్ IV దాదాపు ఒకే విధంగా ఉంటాయి. దీన్ని ముందుగా చదవడం వల్ల 150 మెయిన్స్ మార్కులతో పాటు ప్రిలిమ్స్‌లోనూ ప్రయోజనం కలుగుతుంది.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-TGPSC-G2-PDF"
+      }
+    ]
+  },
+  "steps": {
+    "sunnyScript": [
+      {
+        "segmentId": "L0-S1",
+        "heading": { "en": "1. Know the Real Battlefield (150 + 900)", "te": "1. పరీక్షా స్వరూపం (150 + 900)", "translationStatus": "draft" },
+        "spokenText": {
+          "en": "Welcome to your TGPSC Group-I preparation! Before opening any textbook, let's lock down the official exam structure. Prelims is a single 150-question, 150-mark screening paper lasting two and a half hours. After clearing Prelims, your rank is decided by six descriptive Mains papers worth 150 marks each, totaling 900 marks—plus a compulsory qualifying General English paper at Class 10 standard.",
+          "te": "TGPSC గ్రూప్-1 తయారీకి స్వాగతం! ముందుగా అధికారిక పరీక్షా విధానాన్ని తెలుసుకుందాం. ప్రిలిమ్స్ 150 ప్రశ్నలు, 150 మార్కుల స్క్రీనింగ్ పరీక్ష. మెయిన్స్‌లో 6 పేపర్లు మొత్తం 900 మార్కులకు ఉంటాయి, అదనంగా 10వ తరగతి స్థాయి జనరల్ ఇంగ్లీష్ క్వాలిఫైయింగ్ పేపర్ ఉంటుంది.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-TGPSC-G1-PDF"
+      },
+      {
+        "segmentId": "L0-S2",
+        "heading": { "en": "2. The 4-Layer Study Rule & Telangana Edge", "te": "2. 4-దశల అధ్యయన నియమం & తెలంగాణ ఆధిక్యం", "translationStatus": "draft" },
+        "spokenText": {
+          "en": "Do not study Prelims and Mains separately. Every subject moves through four layers: Base reading, one-page-per-syllabus-line notes, spaced repetition on days 1, 7, 30, and 90, and exam-standard testing. We start Level 1 with Telangana Movement (Paper VI) because it is self-contained, worth 150 Mains marks, and overlaps directly with Group-II Paper IV.",
+          "te": "ప్రిలిమ్స్, మెయిన్స్‌ను వేరువేరుగా చదవకండి. ప్రతి అంశాన్ని 4 దశల్లో చదవండి: ప్రాథమిక అవగాహన, సంక్షిప్త నోట్స్, స్పేస్డ్ రివిజన్ (1, 7, 30, 90 రోజులు), మరియు పరీక్షలు. మనం లెవెల్ 1ను తెలంగాణ ఉద్యమంతో ప్రారంభిస్తాము.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-TGPSC-G2-PDF"
+      }
+    ],
+    "notesAndMnemonic": {
+      "onePageNotes": [
+        {
+          "heading": { "en": "TGPSC Group-I Official Scheme Snapshot", "te": "TGPSC గ్రూప్-1 అధికారిక పథకం సారాంశం", "translationStatus": "draft" },
+          "bullets": [
+            { "en": "Prelims: 150 MCQs | 150 Marks | 2.5 Hours | Screening only (13 syllabus topics).", "te": null, "translationStatus": "pending" },
+            { "en": "General English (Mains): 150 Marks | 3 Hours | X Class Standard | Qualifying only.", "te": null, "translationStatus": "pending" },
+            { "en": "Merit Mains (Papers I–VI): 6 × 150 = 900 Marks | 3 Hours each.", "te": null, "translationStatus": "pending" },
+            { "en": "Paper-I General Essay: 3 Sections × 3 Questions each; write 1 essay per section (3 × 50 = 150).", "te": null, "translationStatus": "pending" },
+            { "en": "Always re-verify the latest notification at tgpsc.gov.in for vacancy count, cut-offs, and any interview updates.", "te": null, "translationStatus": "pending" }
+          ],
+          "sourceRefId": "SRC-TGPSC-G1-PDF"
+        }
+      ],
+      "mnemonic": {
+        "hookTitle": { "en": "4-Layer Study Loop: B-N-R-T", "te": "4-దశల అధ్యయన సూత్రం: B-N-R-T", "translationStatus": "draft" },
+        "formula": { "en": "Base → Notes → Revise (1-7-30-90) → Test", "te": null, "translationStatus": "pending" },
+        "breakdown": [
+          { "en": "B = Base: Read standard NCERT / Telugu Akademi text once for clarity.", "te": null, "translationStatus": "pending" },
+          { "en": "N = Notes: Condense to 1 page per official syllabus line with timelines.", "te": null, "translationStatus": "pending" },
+          { "en": "R = Revise: Flashcard spaced repetition on Day 1, 7, 30, and 90.", "te": null, "translationStatus": "pending" },
+          { "en": "T = Test: 70%+ mastery gate per lesson + weekly mistake notebook review.", "te": null, "translationStatus": "pending" }
+        ]
+      }
+    },
+    "examplesAndTimeline": {
+      "visualType": "flowchart",
+      "items": [
+        {
+          "label": "Step 1",
+          "title": { "en": "Level 0 Diagnostic", "te": null, "translationStatus": "pending" },
+          "detail": { "en": "Measure baseline accuracy across Polity, Telangana History, Economy & Reasoning before starting.", "te": null, "translationStatus": "pending" },
+          "sourceRefId": "SRC-TGPSC-G1-PDF"
+        },
+        {
+          "label": "Step 2",
+          "title": { "en": "Level 1: Telangana Movement (Paper VI)", "te": null, "translationStatus": "pending" },
+          "detail": { "en": "Build a 150-mark Mains pillar first; reuse Group-II Paper IV objective drills.", "te": null, "translationStatus": "pending" },
+          "sourceRefId": "SRC-TGPSC-G2-PDF"
+        },
+        {
+          "label": "Step 3",
+          "title": { "en": "Levels 2–7: Core GS & Reasoning", "te": null, "translationStatus": "pending" },
+          "detail": { "en": "Polity (III) → Economy (IV) → History (II) → Geography (II) → Env/S&T (IV/V) → DI/Reasoning.", "te": null, "translationStatus": "pending" },
+          "sourceRefId": "SRC-TGPSC-G1-PDF"
+        },
+        {
+          "label": "Step 4",
+          "title": { "en": "Levels 8–9: English Qualifying & Mains Lab", "te": null, "translationStatus": "pending" },
+          "detail": { "en": "Clear X-class English drills, 6-theme Essays, and rubric-graded answer writing.", "te": null, "translationStatus": "pending" },
+          "sourceRefId": "SRC-TGPSC-G1-PDF"
+        }
+      ]
+    },
+    "quickCheck": {
+      "isGated": false,
+      "questions": [
+        {
+          "questionId": "L0-QC-1",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "In the uploaded official TGPSC Group-I Scheme of Examination, what is the maximum merit total of the six compulsory Mains papers (Papers I to VI)?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "600 marks", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "750 marks", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "900 marks", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "1050 marks", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "C",
+          "explanation": { "en": "Papers I through VI carry 150 marks each (6 × 150 = 900 marks). General English (150 marks) is qualifying only.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Exam Anatomy",
+          "sourceRefId": "SRC-TGPSC-G1-PDF",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L0-QC-2",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "What is the official syllabus standard specified for the Group-I Mains General English (Qualifying Test)?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "Post-Graduate Standard", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "Honours Degree Standard", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "Intermediate (XII Class) Standard", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "S.S.C. (X Class) Standard", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "D",
+          "explanation": { "en": "Pages 2–3 of the official Group-I PDF explicitly state that the General English qualifying paper is of S.S.C. (X Class) standard.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Exam Anatomy",
+          "sourceRefId": "SRC-TGPSC-G1-PDF",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L0-QC-3",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "Which Group-II paper shares a near word-for-word syllabus overlap with Group-I Mains Paper-VI?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "Group-II Paper-I", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "Group-II Paper-II", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "Group-II Paper-III", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "Group-II Paper-IV", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "D",
+          "explanation": { "en": "Group-II Paper-IV (Telangana Movement and State Formation) matches Group-I Paper-VI across all three eras (1948–1970, 1971–1990, 1991–2014).", "te": null, "translationStatus": "pending" },
+          "topicTag": "Crosswalk Strategy",
+          "sourceRefId": "SRC-TGPSC-G2-PDF",
+          "pyqTag": null
+        }
+      ]
+    },
+    "lessonQuiz": {
+      "isGated": true,
+      "passingScorePercent": 70,
+      "questions": [
+        {
+          "questionId": "L0-Q-1",
+          "format": "statement_analysis",
+          "difficulty": "tgpsc_standard",
+          "stem": { "en": "Consider the following statements regarding the TGPSC Group-I Paper-I (General Essay) as per the official syllabus:", "te": null, "translationStatus": "pending" },
+          "statements": [
+            { "en": "1. The paper is divided into three sections containing three questions each.", "te": null, "translationStatus": "pending" },
+            { "en": "2. A candidate must write three essays, selecting one from each section compulsorily.", "te": null, "translationStatus": "pending" },
+            { "en": "3. Each essay carries 50 marks, making a total of 150 marks.", "te": null, "translationStatus": "pending" }
+          ],
+          "options": [
+            { "id": "A", "text": { "en": "1 and 2 only", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "2 and 3 only", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "1 and 3 only", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "1, 2 and 3", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "D",
+          "explanation": { "en": "All three statements accurately reflect Page 3 of the official Group-I syllabus.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Exam Anatomy",
+          "sourceRefId": "SRC-TGPSC-G1-PDF",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L0-Q-2",
+          "format": "match_following",
+          "difficulty": "tgpsc_standard",
+          "stem": { "en": "Match the Group-I Mains Paper with its primary subject domain:", "te": null, "translationStatus": "pending" },
+          "matchPairs": {
+            "left": [
+              { "en": "1. Paper-II", "te": null, "translationStatus": "pending" },
+              { "en": "2. Paper-III", "te": null, "translationStatus": "pending" },
+              { "en": "3. Paper-IV", "te": null, "translationStatus": "pending" },
+              { "en": "4. Paper-V", "te": null, "translationStatus": "pending" }
+            ],
+            "right": [
+              { "en": "a. Economy and Development", "te": null, "translationStatus": "pending" },
+              { "en": "b. Science & Technology and Data Interpretation", "te": null, "translationStatus": "pending" },
+              { "en": "c. History, Culture and Geography", "te": null, "translationStatus": "pending" },
+              { "en": "d. Indian Society, Constitution and Governance", "te": null, "translationStatus": "pending" }
+            ]
+          },
+          "options": [
+            { "id": "A", "text": { "en": "1-c, 2-d, 3-a, 4-b", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "1-d, 2-c, 3-a, 4-b", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "1-c, 2-a, 3-d, 4-b", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "1-a, 2-d, 3-c, 4-b", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "A",
+          "explanation": { "en": "Paper-II covers History, Culture & Geography; Paper-III covers Indian Society, Constitution & Governance; Paper-IV covers Economy & Development; Paper-V covers S&T and Data Interpretation.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Exam Anatomy",
+          "sourceRefId": "SRC-TGPSC-G1-PDF",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L0-Q-3",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "In the TGPSC Group-II written examination, in which languages is the exam conducted according to the official scheme PDF?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "English and Telugu only", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "English, Telugu and Hindi", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "English, Telugu and Urdu", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "English only", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "C",
+          "explanation": { "en": "Page 1 of the Group-II Scheme PDF states: 'The written exam will be conducted in English, Telugu and Urdu.'", "te": null, "translationStatus": "pending" },
+          "topicTag": "Group-II Scheme",
+          "sourceRefId": "SRC-TGPSC-G2-PDF",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L0-Q-4",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "How many questions and what duration are allotted to the TGPSC Group-I Preliminary Test?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "100 questions in 2 hours", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "150 questions in 2.5 hours", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "150 questions in 3 hours", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "200 questions in 3 hours", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "B",
+          "explanation": { "en": "Preliminary Test consists of 150 objective questions for 150 marks with a duration of 2½ hours.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Exam Anatomy",
+          "sourceRefId": "SRC-TGPSC-G1-PDF",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L0-Q-5",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "Which Prelims syllabus area explicitly pairs 'Environmental Issues' with 'Disaster Management'?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "Item 3", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "Item 4", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "Item 6", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "Item 10", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "B",
+          "explanation": { "en": "Prelims syllabus Item 4 is 'Environmental Issues: Disaster Management- Prevention and Mitigation Strategies.'", "te": null, "translationStatus": "pending" },
+          "topicTag": "Prelims Syllabus",
+          "sourceRefId": "SRC-TGPSC-G1-PDF",
+          "pyqTag": null
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "cardId": "L0-FC-1",
+        "front": { "en": "Group-I Prelims Marks & Duration?", "te": null, "translationStatus": "pending" },
+        "back": { "en": "150 Questions | 150 Marks | 2.5 Hours | Screening only (does not count toward final rank).", "te": null, "translationStatus": "pending" },
+        "intervalPlanDays": [1, 7, 30, 90],
+        "sourceRefId": "SRC-TGPSC-G1-PDF"
+      },
+      {
+        "cardId": "L0-FC-2",
+        "front": { "en": "Group-I Mains Total Merit Marks?", "te": null, "translationStatus": "pending" },
+        "back": { "en": "900 Marks across 6 compulsory papers (Papers I–VI, 150 marks each) + General English (150 marks, qualifying only, SSC standard).", "te": null, "translationStatus": "pending" },
+        "intervalPlanDays": [1, 7, 30, 90],
+        "sourceRefId": "SRC-TGPSC-G1-PDF"
+      },
+      {
+        "cardId": "L0-FC-3",
+        "front": { "en": "Paper-I General Essay Structure?", "te": null, "translationStatus": "pending" },
+        "back": { "en": "3 Sections (3 questions each). Write 1 essay per section = 3 essays × 50 marks = 150 marks.", "te": null, "translationStatus": "pending" },
+        "intervalPlanDays": [1, 7, 30, 90],
+        "sourceRefId": "SRC-TGPSC-G1-PDF"
+      }
+    ]
+  }
+}

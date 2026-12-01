@@ -1,0 +1,16 @@
+{
+  "name": "TGPSC Group-I Mastery Platform",
+  "short_name": "TGPSC Group-I",
+  "description": "Offline-capable bilingual prep platform for TGPSC Group-I Prelims, Mains, and Interview with Sunny AI Teacher.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

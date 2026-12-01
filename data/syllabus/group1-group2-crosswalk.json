@@ -1,0 +1,260 @@
+{
+  "documentType": "group1_group2_crosswalk",
+  "schemaVersion": "1.0.0",
+  "description": "Maps every Group-I curriculum level to Group-I Mains units, Group-I Prelims items, and equivalent Group-II objective papers for integrated study and MCQ practice.",
+  "mappings": [
+    {
+      "mappingId": "CW-L1-TG-MOVEMENT",
+      "curriculumLevelId": "L1",
+      "topicCluster": {
+        "en": "Telangana Movement and State Formation (1948–2014)",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P6",
+      "group1MainsUnitIds": [
+        "G1-P6-I-1", "G1-P6-I-2", "G1-P6-I-3", "G1-P6-I-4", "G1-P6-I-5",
+        "G1-P6-II-1", "G1-P6-II-2", "G1-P6-II-3", "G1-P6-II-4", "G1-P6-II-5",
+        "G1-P6-III-1", "G1-P6-III-2", "G1-P6-III-3", "G1-P6-III-4", "G1-P6-III-5"
+      ],
+      "group1PrelimsUnitIds": ["G1-PRE-10", "G1-PRE-11"],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P4",
+          "unitIds": [
+            "G2-P4-I-1", "G2-P4-I-2", "G2-P4-I-3", "G2-P4-I-4", "G2-P4-I-5",
+            "G2-P4-II-1", "G2-P4-II-2", "G2-P4-II-3", "G2-P4-II-4", "G2-P4-II-5",
+            "G2-P4-III-1", "G2-P4-III-2", "G2-P4-III-3", "G2-P4-III-4", "G2-P4-III-5"
+          ],
+          "notes": "Near word-for-word match across all 3 eras and 15 units; ideal source for objective PYQ drills."
+        },
+        {
+          "paperId": "G2-P1",
+          "unitIds": ["G2-P1-07", "G2-P1-08"],
+          "notes": "Reinforces Telangana culture, arts, and state policy items in Paper-I GS."
+        }
+      ],
+      "overlapStrength": "near_identical"
+    },
+    {
+      "mappingId": "CW-L2-POLITY-SOCIETY-GOV",
+      "curriculumLevelId": "L2",
+      "topicCluster": {
+        "en": "Indian Society, Constitution, Polity & Governance",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P3",
+      "group1MainsUnitIds": [
+        "G1-P3-I-1", "G1-P3-I-2", "G1-P3-I-3", "G1-P3-I-4", "G1-P3-I-5",
+        "G1-P3-II-1", "G1-P3-II-2", "G1-P3-II-3", "G1-P3-II-4", "G1-P3-II-5",
+        "G1-P3-III-1", "G1-P3-III-2", "G1-P3-III-3", "G1-P3-III-4", "G1-P3-III-5"
+      ],
+      "group1PrelimsUnitIds": ["G1-PRE-08", "G1-PRE-09", "G1-PRE-10", "G1-PRE-12"],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P2",
+          "unitIds": [
+            "G2-P2-II-1", "G2-P2-II-2", "G2-P2-II-3", "G2-P2-II-4", "G2-P2-II-5",
+            "G2-P2-II-6", "G2-P2-II-7", "G2-P2-II-8", "G2-P2-II-9", "G2-P2-II-10",
+            "G2-P2-III-1", "G2-P2-III-2", "G2-P2-III-3", "G2-P2-III-4", "G2-P2-III-5"
+          ],
+          "notes": "Group-II Paper-II Parts II and III cover Constitution/Politics and Social Structure/Public Policies."
+        },
+        {
+          "paperId": "G2-P1",
+          "unitIds": ["G2-P1-08", "G2-P1-09"],
+          "notes": "Telangana policies and social exclusion items."
+        }
+      ],
+      "overlapStrength": "high"
+    },
+    {
+      "mappingId": "CW-L3-ECONOMY",
+      "curriculumLevelId": "L3",
+      "topicCluster": {
+        "en": "Indian & Telangana Economy and Development",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P4",
+      "group1MainsUnitIds": [
+        "G1-P4-I-1", "G1-P4-I-2", "G1-P4-I-3", "G1-P4-I-4", "G1-P4-I-5",
+        "G1-P4-II-1", "G1-P4-II-2", "G1-P4-II-3", "G1-P4-II-4", "G1-P4-II-5"
+      ],
+      "group1PrelimsUnitIds": ["G1-PRE-05", "G1-PRE-10"],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P3",
+          "unitIds": [
+            "G2-P3-I-1", "G2-P3-I-2", "G2-P3-I-3", "G2-P3-I-4", "G2-P3-I-5",
+            "G2-P3-II-1", "G2-P3-II-2", "G2-P3-II-3", "G2-P3-II-4", "G2-P3-II-5",
+            "G2-P3-III-1", "G2-P3-III-2", "G2-P3-III-3", "G2-P3-III-4"
+          ],
+          "notes": "Group-II Paper-III matches Indian Economy, Telangana Economy, and Development Issues directly."
+        }
+      ],
+      "overlapStrength": "high"
+    },
+    {
+      "mappingId": "CW-L4-HISTORY-CULTURE",
+      "curriculumLevelId": "L4",
+      "topicCluster": {
+        "en": "History & Cultural Heritage of India and Telangana",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P2",
+      "group1MainsUnitIds": [
+        "G1-P2-I-1", "G1-P2-I-2", "G1-P2-I-3", "G1-P2-I-4", "G1-P2-I-5",
+        "G1-P2-II-1", "G1-P2-II-2", "G1-P2-II-3", "G1-P2-II-4", "G1-P2-II-5"
+      ],
+      "group1PrelimsUnitIds": ["G1-PRE-07", "G1-PRE-11"],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P2",
+          "unitIds": [
+            "G2-P2-I-1", "G2-P2-I-2", "G2-P2-I-3", "G2-P2-I-4", "G2-P2-I-5"
+          ],
+          "notes": "Group-II Paper-II Part I aligns directly with Indian and Telangana History & Culture."
+        },
+        {
+          "paperId": "G2-P1",
+          "unitIds": ["G2-P1-06", "G2-P1-07"],
+          "notes": "Prelims-style Indian heritage and Telangana arts/literature items."
+        }
+      ],
+      "overlapStrength": "high"
+    },
+    {
+      "mappingId": "CW-L5-GEOGRAPHY",
+      "curriculumLevelId": "L5",
+      "topicCluster": {
+        "en": "Geography of World, India and Telangana",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P2",
+      "group1MainsUnitIds": [
+        "G1-P2-III-1", "G1-P2-III-2", "G1-P2-III-3", "G1-P2-III-4", "G1-P2-III-5"
+      ],
+      "group1PrelimsUnitIds": ["G1-PRE-06"],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P1",
+          "unitIds": ["G2-P1-05"],
+          "notes": "World, Indian and Telangana Geography is tested objectively in Group-II Paper-I item 5."
+        }
+      ],
+      "overlapStrength": "partial"
+    },
+    {
+      "mappingId": "CW-L6-ENV-SCI-TECH",
+      "curriculumLevelId": "L6",
+      "topicCluster": {
+        "en": "Environment, Disaster Management & Science and Technology",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P5",
+      "group1MainsUnitIds": [
+        "G1-P4-III-1", "G1-P4-III-2", "G1-P4-III-3", "G1-P4-III-4", "G1-P4-III-5",
+        "G1-P5-I-1", "G1-P5-I-2", "G1-P5-I-3", "G1-P5-I-4", "G1-P5-I-5",
+        "G1-P5-II-1", "G1-P5-II-2", "G1-P5-II-3", "G1-P5-II-4", "G1-P5-II-5"
+      ],
+      "group1PrelimsUnitIds": ["G1-PRE-03", "G1-PRE-04"],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P1",
+          "unitIds": ["G2-P1-03", "G2-P1-04"],
+          "notes": "General Science, S&T achievements, and Environment/Disaster Management."
+        },
+        {
+          "paperId": "G2-P3",
+          "unitIds": ["G2-P3-III-5"],
+          "notes": "Environment and Sustainable Development unit in Group-II Paper-III."
+        }
+      ],
+      "overlapStrength": "high"
+    },
+    {
+      "mappingId": "CW-L7-REASONING-DI",
+      "curriculumLevelId": "L7",
+      "topicCluster": {
+        "en": "Logical Reasoning, Analytical Ability & Data Interpretation",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P5",
+      "group1MainsUnitIds": [
+        "G1-P5-III-1", "G1-P5-III-2", "G1-P5-III-3", "G1-P5-III-4", "G1-P5-III-5"
+      ],
+      "group1PrelimsUnitIds": ["G1-PRE-13"],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P1",
+          "unitIds": ["G2-P1-10"],
+          "notes": "Logical Reasoning, Analytical Ability and Data Interpretation."
+        }
+      ],
+      "overlapStrength": "high"
+    },
+    {
+      "mappingId": "CW-L8-GENERAL-ENGLISH",
+      "curriculumLevelId": "L8",
+      "topicCluster": {
+        "en": "General English (Qualifying Test – X Class Standard)",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-ENG",
+      "group1MainsUnitIds": [
+        "G1-ENG-01", "G1-ENG-02", "G1-ENG-03", "G1-ENG-04",
+        "G1-ENG-05", "G1-ENG-06", "G1-ENG-07", "G1-ENG-08"
+      ],
+      "group1PrelimsUnitIds": [],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P1",
+          "unitIds": ["G2-P1-11"],
+          "notes": "Group-II Paper-I item 11 tests Basic English (10th Class Standard), useful for grammar & error-spotting drills."
+        }
+      ],
+      "overlapStrength": "partial"
+    },
+    {
+      "mappingId": "CW-L9-ESSAY-MAINS-LAB",
+      "curriculumLevelId": "L9",
+      "topicCluster": {
+        "en": "General Essay & Cross-Paper Mains Answer Writing",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P1",
+      "group1MainsUnitIds": ["G1-P1-S1", "G1-P1-S2", "G1-P1-S3"],
+      "group1PrelimsUnitIds": ["G1-PRE-01", "G1-PRE-02"],
+      "group2Alignments": [],
+      "overlapStrength": "mains_only"
+    },
+    {
+      "mappingId": "CW-LCA-CURRENT-AFFAIRS",
+      "curriculumLevelId": "LCA",
+      "topicCluster": {
+        "en": "Current Affairs & International Relations (Ongoing)",
+        "te": null,
+        "translationStatus": "pending"
+      },
+      "group1MainsPaperId": "G1-MAINS-P1",
+      "group1MainsUnitIds": ["G1-P1-S1", "G1-P1-S2", "G1-P1-S3"],
+      "group1PrelimsUnitIds": ["G1-PRE-01", "G1-PRE-02"],
+      "group2Alignments": [
+        {
+          "paperId": "G2-P1",
+          "unitIds": ["G2-P1-01", "G2-P1-02"],
+          "notes": "Current Affairs (Regional, National, International) and International Relations."
+        }
+      ],
+      "overlapStrength": "high"
+    }
+  ]
+}

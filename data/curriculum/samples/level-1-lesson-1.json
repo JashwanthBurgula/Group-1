@@ -1,0 +1,356 @@
+{
+  "documentType": "sunny_lesson",
+  "schemaVersion": "1.0.0",
+  "lessonId": "L1-LES-01",
+  "levelId": "L1",
+  "title": {
+    "en": "Era 1A: Historical Background, Mulki Farman (1919), Mulki League & 1948–52",
+    "te": "దశ 1A: చారిత్రక నేపథ్యం, ముల్కీ ఫర్మాన్ (1919), ముల్కీ లీగ్ & 1948–52",
+    "translationStatus": "draft"
+  },
+  "officialUnitRefs": ["G1-P6-I-1", "G2-P4-I-1"],
+  "sources": [
+    {
+      "id": "SRC-G1-P6",
+      "sourceType": "tgpsc_official_pdf",
+      "citation": "TGPSC Group-I Paper-VI & Group-II Paper-IV Official Syllabus (Unit I.1)",
+      "url": "https://www.tgpsc.gov.in",
+      "reviewStatus": "human_verified"
+    },
+    {
+      "id": "SRC-TA-TM",
+      "sourceType": "telugu_akademi",
+      "citation": "Telugu Akademi: Telangana Movement and State Formation (Era I: 1948–1970)",
+      "reviewStatus": "human_verified"
+    },
+    {
+      "id": "SRC-FARMAN-1919",
+      "sourceType": "govt_order_or_act",
+      "citation": "VII Nizam Mir Osman Ali Khan Farman-e-Mubarak (1919) on Mulki Rules & Civil Service Eligibility",
+      "reviewStatus": "human_verified"
+    }
+  ],
+  "reviewStatus": "human_verified",
+  "sunnyAssist": {
+    "plainSummary": {
+      "en": "The Telangana issue began over jobs and administrative fairness long before 1956. Under Salar Jung I's reforms in Hyderabad State, educated outsiders ('Non-Mulkis') entered administration, sparking local ('Mulki') resentment. Nizam Mir Osman Ali Khan formalized Mulki protection in his 1919 Farman (15 years' residence or birth), citizens formed the Mulki League in 1935, and after Hyderabad merged with India in 1948, Non-Mulki recruitment under Military Rule and Vellodi's administration revived the conflict.",
+      "te": "1956కు ముందే హైదరాబాద్ రాష్ట్రంలో స్థానికులు (ముల్కీలు), స్థానికేతరుల (నాన్-ముల్కీలు) మధ్య ఉద్యోగాల అంశంపై వివాదం మొదలైంది. 1919లో ఏడవ నిజాం మీర్ ఉస్మాన్ అలీ ఖాన్ ముల్కీ ఫర్మాన్ జారీ చేశారు. 1935లో ముల్కీ లీగ్ ఏర్పడింది. 1948 విలీనం తర్వాత సైనిక పాలన మరియు వెల్లోడి ప్రభుత్వంలో ముల్కీ నిబంధనల ఉల్లంఘన జరిగింది.",
+      "translationStatus": "draft"
+    },
+    "ragChunks": [
+      {
+        "chunkId": "L1-L1-C1",
+        "keywords": ["salar jung", "mulki", "non-mulki", "diwani", "administration", "origin"],
+        "content": {
+          "en": "Salar Jung I (Mir Turab Ali Khan), Diwan of Hyderabad State, introduced modern administrative reforms (such as Zila Bandi and modern departments). Because Hyderabad initially lacked Western-educated local personnel, he recruited qualified administrators from North India and neighbouring presidencies ('Non-Mulkis'), creating the original Mulki vs Non-Mulki employment tension.",
+          "te": "సాలార్ జంగ్-1 హైదరాబాద్ రాష్ట్రంలో ఆధునిక పరిపాలనా సంస్కరణలు ప్రవేశపెట్టారు. ఆంగ్ల విద్య పొందిన స్థానికుల కొరత కారణంగా బయటి ప్రాంతాల నుండి నాన్-ముల్కీలను నియమించడంతో ముల్కీ-నాన్-ముల్కీ సమస్య ప్రారంభమైంది.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-TA-TM"
+      },
+      {
+        "chunkId": "L1-L1-C2",
+        "keywords": ["1919", "farman", "mir osman ali khan", "15 years", "definition", "mulki"],
+        "content": {
+          "en": "VII Nizam Mir Osman Ali Khan issued the 1919 Farman defining a 'Mulki' for civil services as a person born in Hyderabad State, or one who had permanently resided in the State for at least 15 years (with an affidavit declaring intent not to return to their place of origin), or someone whose father completed 15 years of Hyderabad State service.",
+          "te": "1919లో ఏడవ నిజాం మీర్ ఉస్మాన్ అలీ ఖాన్ జారీ చేసిన ఫర్మాన్ ప్రకారం, హైదరాబాద్ రాష్ట్రంలో జన్మించినవారు లేదా కనీసం 15 సంవత్సరాలు శాశ్వతంగా నివసించినవారు ముల్కీగా గుర్తించబడ్డారు.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-FARMAN-1919"
+      },
+      {
+        "chunkId": "L1-L1-C3",
+        "keywords": ["1935", "mulki league", "nizam subjects league", "1948", "military rule", "vellodi"],
+        "content": {
+          "en": "In 1935, Hyderabad intellectuals and leaders founded Nizam's Subjects League (popularly called the Mulki League) advocating 'Hyderabad for Hyderabadis' and Mulki safeguards. After the September 1948 Police Action (Merger into the Indian Union), the Military Government (1948–49) and M.K. Vellodi's civil administration (1950–52) appointed many non-Mulkis from Madras and Bombay provinces, leading to widespread violation of Mulki rules.",
+          "te": "1935లో నిజాం సబ్జెక్ట్స్ లీగ్ (ముల్కీ లీగ్) ఏర్పడింది. 1948 సెప్టెంబర్‌లో హైదరాబాద్ భారత్‌లో విలీనమైన తర్వాత సైనిక పాలన (1948–49) మరియు ఎం.కె. వెల్లోడి పాలనలో (1950–52) ముల్కీ నిబంధనలు ఉల్లంఘించబడ్డాయి.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-TA-TM"
+      }
+    ]
+  },
+  "steps": {
+    "sunnyScript": [
+      {
+        "segmentId": "L1-L1-S1",
+        "heading": { "en": "1. Telangana as a Distinctive Unit & Salar Jung's Reforms", "te": "1. ప్రత్యేక సాంస్కృతిక ప్రాంతంగా తెలంగాణ & సాలార్ జంగ్ సంస్కరణలు", "translationStatus": "draft" },
+        "spokenText": {
+          "en": "Let's begin Paper VI at the roots. Long before 1956, Telangana was a distinct cultural region within Hyderabad Princely State—marked by its own dialects, fairs like Sammakka-Sarakka Jatara, Bonalu, and Bathukamma, and multi-community crafts. In the 19th century, Prime Minister Salar Jung I modernized Hyderabad's administration. To run the new departments, he hired educated outsiders, known as Non-Mulkis. Locals—called Mulkis—soon felt sidelined in public employment.",
+          "te": "పేపర్-VI ను మూలాల నుండి ప్రారంభిద్దాం. 1956కు ముందే హైదరాబాద్ సంస్థానంలో తెలంగాణ ఒక ప్రత్యేక సాంస్కృతిక ప్రాంతం. సాలార్ జంగ్-1 పరిపాలనను ఆధునీకరించే క్రమంలో బయటి నుండి విద్యావంతులను (నాన్-ముల్కీలు) నియమించడంతో స్థానిక ముల్కీలలో ఉద్యోగ అసంతృప్తి మొదలైంది.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-TA-TM"
+      },
+      {
+        "segmentId": "L1-L1-S2",
+        "heading": { "en": "2. The 1919 Farman & 1935 Mulki League", "te": "2. 1919 ఫర్మాన్ & 1935 ముల్కీ లీగ్", "translationStatus": "draft" },
+        "spokenText": {
+          "en": "To calm rising resentment, the seventh Nizam, Mir Osman Ali Khan, issued a landmark Farman in 1919. Remember the number 15: a Mulki was defined by birth in Hyderabad State, or 15 years of permanent residence with no intention of returning elsewhere. Later, in 1935, educated Hyderabadis formed Nizam's Subjects League—known as the Mulki League—to protect local jobs and civic rights.",
+          "te": "ఈ అసంతృప్తిని తగ్గించడానికి 1919లో ఏడవ నిజాం మీర్ ఉస్మాన్ అలీ ఖాన్ ముల్కీ ఫర్మాన్ జారీ చేశారు. 15 సంవత్సరాల శాశ్వత నివాసం లేదా రాష్ట్రంలో జన్మించడం ముల్కీ అర్హతగా నిర్ణయించబడింది. 1935లో స్థానికుల హక్కుల కోసం ముల్కీ లీగ్ స్థాపించబడింది.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-FARMAN-1919"
+      },
+      {
+        "segmentId": "L1-L1-S3",
+        "heading": { "en": "3. 1948 Merger, Military Rule & Vellodi (1948–1952)", "te": "3. 1948 విలీనం, సైనిక పాలన & వెల్లోడి కాలం (1948–1952)", "translationStatus": "draft" },
+        "spokenText": {
+          "en": "In September 1948, Hyderabad merged into the Indian Union. First came Military Rule under Major General J.N. Chaudhuri, followed in 1950 by a civilian government headed by M.K. Vellodi. Because administrative personnel were brought in from Madras and other states—often bypassing Mulki rules and using bogus Mulki certificates—dissatisfaction exploded among local youth, setting the stage for the 1952 Mulki agitation.",
+          "te": "1948 సెప్టెంబర్‌లో హైదరాబాద్ భారత యూనియన్‌లో విలీనమైంది. ఆ తర్వాత సైనిక పాలన మరియు ఎం.కె. వెల్లోడి పాలనలో (1948–52) పొరుగు రాష్ట్రాల నుండి అధికారులను నియమించి ముల్కీ నిబంధనలను ఉల్లంఘించడంతో 1952 ముల్కీ ఉద్యమానికి పునాది పడింది.",
+          "translationStatus": "draft"
+        },
+        "sourceRefId": "SRC-G1-P6"
+      }
+    ],
+    "notesAndMnemonic": {
+      "onePageNotes": [
+        {
+          "heading": { "en": "Origin & Evolution of Mulki Rules (Pre-1952)", "te": "ముల్కీ నిబంధనల ఆవిర్భావం (1952కు ముందు)", "translationStatus": "draft" },
+          "bullets": [
+            { "en": "Salar Jung I Reforms (1853–1883): Modernized judiciary, revenue (Zila Bandi), and secretariat; triggered Mulki vs Non-Mulki divide.", "te": null, "translationStatus": "pending" },
+            { "en": "VII Nizam's Farman (1919): Defined Mulki — birth in Hyderabad State OR 15 years continuous permanent residence (with affidavit) OR 15 years of father's state service.", "te": null, "translationStatus": "pending" },
+            { "en": "Nizam's Subjects League / Mulki League (1935): Sought 'Hyderabad for Hyderabadis', local representation, and strict enforcement of Mulki rules.", "te": null, "translationStatus": "pending" },
+            { "en": "Merger (Sept 1948) → Military Rule (1948–49, J.N. Chaudhuri) → Vellodi Administration (1950–52): Heavy influx of Non-Mulkis from Madras/Bombay; violation of Mulki safeguards.", "te": null, "translationStatus": "pending" }
+          ],
+          "sourceRefId": "SRC-TA-TM"
+        }
+      ],
+      "mnemonic": {
+        "hookTitle": { "en": "Timeline Anchor: S-F-L-M-V", "te": "కాలక్రమ సూత్రం: S-F-L-M-V", "translationStatus": "draft" },
+        "formula": { "en": "Salar Jung (Origin) → 1919 Farman (15 yrs) → 1935 League → 1948 Merger/Military → 1950 Vellodi", "te": null, "translationStatus": "pending" },
+        "breakdown": [
+          { "en": "S = Salar Jung I reforms started Non-Mulki recruitment.", "te": null, "translationStatus": "pending" },
+          { "en": "F = Farman of 1919 by Mir Osman Ali Khan (15-year Mulki rule).", "te": null, "translationStatus": "pending" },
+          { "en": "L = League (Nizam's Subjects / Mulki League, 1935).", "te": null, "translationStatus": "pending" },
+          { "en": "M = Merger & Military Rule (1948–49).", "te": null, "translationStatus": "pending" },
+          { "en": "V = Vellodi civilian administration (1950–52) before 1952 elections.", "te": null, "translationStatus": "pending" }
+        ]
+      }
+    },
+    "examplesAndTimeline": {
+      "visualType": "timeline",
+      "items": [
+        {
+          "label": "1853–1883",
+          "title": { "en": "Salar Jung I Administrative Reforms", "te": null, "translationStatus": "pending" },
+          "detail": { "en": "Creation of modern departments and recruitment of Non-Mulki personnel.", "te": null, "translationStatus": "pending" },
+          "sourceRefId": "SRC-TA-TM"
+        },
+        {
+          "label": "1919",
+          "title": { "en": "VII Nizam's Mulki Farman", "te": null, "translationStatus": "pending" },
+          "detail": { "en": "Mir Osman Ali Khan formally codifies the 15-year residency / birth definition of a Mulki.", "te": null, "translationStatus": "pending" },
+          "sourceRefId": "SRC-FARMAN-1919"
+        },
+        {
+          "label": "1935",
+          "title": { "en": "Nizam's Subjects League (Mulki League)", "te": null, "translationStatus": "pending" },
+          "detail": { "en": "Organized assertion of Mulki employment rights and Hyderabad civic identity.", "te": null, "translationStatus": "pending" },
+          "sourceRefId": "SRC-G1-P6"
+        },
+        {
+          "label": "1948–1952",
+          "title": { "en": "Merger, Military Rule & Vellodi Ministry", "te": null, "translationStatus": "pending" },
+          "detail": { "en": "Integration into Indian Union (1948); Non-Mulki appointments & bogus certificates under Military Rule and M.K. Vellodi.", "te": null, "translationStatus": "pending" },
+          "sourceRefId": "SRC-TA-TM"
+        }
+      ]
+    },
+    "quickCheck": {
+      "isGated": false,
+      "questions": [
+        {
+          "questionId": "L1-L1-QC-1",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "Under the VII Nizam's Farman of 1919, how many years of continuous residence in Hyderabad State was required to qualify as a Mulki by domicile?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "5 years", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "10 years", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "12 years", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "15 years", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "D",
+          "explanation": { "en": "The 1919 Farman required 15 years of continuous permanent residence (with an affidavit) or birth in the State.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Mulki Rules 1919",
+          "sourceRefId": "SRC-FARMAN-1919",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L1-L1-QC-2",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "In which year was the Nizam's Subjects League (popularly known as the Mulki League) established?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "1919", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "1935", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "1948", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "1952", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "B",
+          "explanation": { "en": "The Mulki League (Nizam's Subjects League) was established in 1935.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Mulki League 1935",
+          "sourceRefId": "SRC-G1-P6",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L1-L1-QC-3",
+          "format": "single_choice",
+          "difficulty": "foundation",
+          "stem": { "en": "Which Diwan's administrative modernization in Hyderabad State is associated with the initial emergence of the Mulki vs Non-Mulki employment issue?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "Salar Jung I", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "Mir Laiq Ali", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "Sir Akbar Hydari", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "Burgula Ramakrishna Rao", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "A",
+          "explanation": { "en": "Salar Jung I's 19th-century administrative reforms brought in Non-Mulki educated officials, initiating the Mulki vs Non-Mulki issue.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Salar Jung Reforms",
+          "sourceRefId": "SRC-TA-TM",
+          "pyqTag": null
+        }
+      ]
+    },
+    "lessonQuiz": {
+      "isGated": true,
+      "passingScorePercent": 70,
+      "questions": [
+        {
+          "questionId": "L1-L1-Q-1",
+          "format": "statement_analysis",
+          "difficulty": "tgpsc_standard",
+          "stem": { "en": "Consider the following statements regarding the Mulki Rules in Hyderabad State:", "te": null, "translationStatus": "pending" },
+          "statements": [
+            { "en": "1. The 1919 Farman was issued during the reign of VII Nizam Mir Osman Ali Khan.", "te": null, "translationStatus": "pending" },
+            { "en": "2. Under the 1919 Farman, a person who resided continuously in Hyderabad State for 15 years with an affidavit of permanent settlement qualified as a Mulki.", "te": null, "translationStatus": "pending" },
+            { "en": "3. The Mulki League was formed immediately after the 1948 Police Action.", "te": null, "translationStatus": "pending" }
+          ],
+          "options": [
+            { "id": "A", "text": { "en": "1 and 2 only", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "2 and 3 only", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "1 and 3 only", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "1, 2 and 3", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "A",
+          "explanation": { "en": "Statements 1 and 2 are correct. Statement 3 is incorrect because Nizam's Subjects League (Mulki League) was established in 1935, prior to 1948.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Mulki Rules 1919",
+          "sourceRefId": "SRC-FARMAN-1919",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L1-L1-Q-2",
+          "format": "chronology",
+          "difficulty": "tgpsc_standard",
+          "stem": { "en": "Arrange the following milestones in chronological order from earliest to latest:", "te": null, "translationStatus": "pending" },
+          "statements": [
+            { "en": "1. Establishment of Nizam's Subjects League (Mulki League)", "te": null, "translationStatus": "pending" },
+            { "en": "2. VII Nizam's Farman defining Mulki eligibility", "te": null, "translationStatus": "pending" },
+            { "en": "3. Civilian Administration of M.K. Vellodi in Hyderabad State", "te": null, "translationStatus": "pending" },
+            { "en": "4. Merger of Hyderabad State into the Indian Union", "te": null, "translationStatus": "pending" }
+          ],
+          "options": [
+            { "id": "A", "text": { "en": "2 – 1 – 4 – 3", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "1 – 2 – 4 – 3", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "2 – 4 – 1 – 3", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "1 – 4 – 2 – 3", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "A",
+          "explanation": { "en": "1919 Farman (2) → 1935 Mulki League (1) → Sept 1948 Merger (4) → 1950–52 Vellodi Administration (3).", "te": null, "translationStatus": "pending" },
+          "topicTag": "Chronology",
+          "sourceRefId": "SRC-G1-P6",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L1-L1-Q-3",
+          "format": "assertion_reason",
+          "difficulty": "tgpsc_standard",
+          "stem": { "en": "Assertion (A): Employment tensions escalated sharply in Hyderabad State between 1948 and 1952.\nReason (R): Under Military Rule and the Vellodi administration, personnel from neighbouring provinces were recruited into Hyderabad services, weakening enforcement of Mulki rules.", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "(A) is true but (R) is false", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "(A) is false but (R) is true", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "A",
+          "explanation": { "en": "Influx of Non-Mulki officials during 1948–52 under Military Rule and Vellodi directly triggered the 1952 Mulki agitation.", "te": null, "translationStatus": "pending" },
+          "topicTag": "1948-1952 Policies",
+          "sourceRefId": "SRC-TA-TM",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L1-L1-Q-4",
+          "format": "match_following",
+          "difficulty": "tgpsc_standard",
+          "stem": { "en": "Match the administrative period/milestone with its key figure or feature:", "te": null, "translationStatus": "pending" },
+          "matchPairs": {
+            "left": [
+              { "en": "1. 19th-century Administrative Reforms", "te": null, "translationStatus": "pending" },
+              { "en": "2. 1919 Mulki Farman", "te": null, "translationStatus": "pending" },
+              { "en": "3. 1948–1949 Military Rule", "te": null, "translationStatus": "pending" },
+              { "en": "4. 1950–1952 Civilian Administration", "te": null, "translationStatus": "pending" }
+            ],
+            "right": [
+              { "en": "a. M.K. Vellodi", "te": null, "translationStatus": "pending" },
+              { "en": "b. Salar Jung I", "te": null, "translationStatus": "pending" },
+              { "en": "c. Mir Osman Ali Khan", "te": null, "translationStatus": "pending" },
+              { "en": "d. Maj. Gen. J.N. Chaudhuri", "te": null, "translationStatus": "pending" }
+            ]
+          },
+          "options": [
+            { "id": "A", "text": { "en": "1-b, 2-c, 3-d, 4-a", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "1-c, 2-b, 3-d, 4-a", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "1-b, 2-d, 3-c, 4-a", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "1-a, 2-c, 3-d, 4-b", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "A",
+          "explanation": { "en": "Salar Jung I led 19th-century reforms; VII Nizam Mir Osman Ali Khan issued the 1919 Farman; Maj. Gen. J.N. Chaudhuri headed the Military Government (1948–49); M.K. Vellodi led the 1950–52 civilian administration.", "te": null, "translationStatus": "pending" },
+          "topicTag": "1948-1952 Policies",
+          "sourceRefId": "SRC-TA-TM",
+          "pyqTag": null
+        },
+        {
+          "questionId": "L1-L1-Q-5",
+          "format": "single_choice",
+          "difficulty": "tgpsc_standard",
+          "stem": { "en": "Which of the following was NOT a criterion for Mulki status under the VII Nizam's 1919 Farman?", "te": null, "translationStatus": "pending" },
+          "options": [
+            { "id": "A", "text": { "en": "Birth in Hyderabad State", "te": null, "translationStatus": "pending" } },
+            { "id": "B", "text": { "en": "15 years of continuous permanent residence in the State", "te": null, "translationStatus": "pending" } },
+            { "id": "C", "text": { "en": "Ownership of agricultural land for 3 years regardless of residence", "te": null, "translationStatus": "pending" } },
+            { "id": "D", "text": { "en": "15 years of Hyderabad State service completed by one's father", "te": null, "translationStatus": "pending" } }
+          ],
+          "correctOptionId": "C",
+          "explanation": { "en": "The 1919 Farman based Mulki status on birth, 15 years of continuous permanent residence (with affidavit), or 15 years of father's state service—not 3-year land ownership.", "te": null, "translationStatus": "pending" },
+          "topicTag": "Mulki Rules 1919",
+          "sourceRefId": "SRC-FARMAN-1919",
+          "pyqTag": null
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "cardId": "L1-L1-FC-1",
+        "front": { "en": "What defined a 'Mulki' in the 1919 Farman?", "te": null, "translationStatus": "pending" },
+        "back": { "en": "Birth in Hyderabad State, OR 15 years continuous permanent residence (with affidavit), OR father's 15 years of Hyderabad State service.", "te": null, "translationStatus": "pending" },
+        "intervalPlanDays": [1, 7, 30, 90],
+        "sourceRefId": "SRC-FARMAN-1919"
+      },
+      {
+        "cardId": "L1-L1-FC-2",
+        "front": { "en": "What was the Mulki League (1935) officially named?", "te": null, "translationStatus": "pending" },
+        "back": { "en": "Nizam's Subjects League (established 1935 to protect Mulki employment and local rights).", "te": null, "translationStatus": "pending" },
+        "intervalPlanDays": [1, 7, 30, 90],
+        "sourceRefId": "SRC-G1-P6"
+      },
+      {
+        "cardId": "L1-L1-FC-3",
+        "front": { "en": "Who headed Hyderabad's administration between 1948 and 1952?", "te": null, "translationStatus": "pending" },
+        "back": { "en": "1948–1949: Military Governor Maj. Gen. J.N. Chaudhuri; 1950–1952: Chief Minister M.K. Vellodi (civilian rule before the 1952 elected ministry).", "te": null, "translationStatus": "pending" },
+        "intervalPlanDays": [1, 7, 30, 90],
+        "sourceRefId": "SRC-TA-TM"
+      }
+    ]
+  }
+}

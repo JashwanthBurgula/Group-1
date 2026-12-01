@@ -1,0 +1,421 @@
+{
+  "documentType": "official_exam_syllabus",
+  "schemaVersion": "1.0.0",
+  "exam": "TGPSC_GROUP_1",
+  "standard": "HONS. DEGREE STANDARD",
+  "languages": ["English", "Telugu", "Urdu"],
+  "verifiedAgainst": {
+    "sourceDescription": "Uploaded official TGPSC Scheme and Syllabus for Recruitment to the Posts of Group-I Services (11 pages)",
+    "verifiedDate": "2026-12-01",
+    "reverifyUrl": "https://www.tgpsc.gov.in"
+  },
+  "scheme": {
+    "prelimsMarks": 150,
+    "qualifyingMarks": 150,
+    "mainsMeritMarks": 900,
+    "interviewStageListedInPdf": false,
+    "interviewStageFeatureFlag": false,
+    "note": "Preliminary Test is for short-listing candidates to the Written Main Examination (6 compulsory papers totaling 900 marks). General English (150 marks, SSC/X Class standard) is qualifying only. No Interview stage is listed in the uploaded PDF; verify against the latest TGPSC notification before locking."
+  },
+  "papers": [
+    {
+      "paperId": "G1-PRELIMS",
+      "stage": "prelims",
+      "paperType": "objective_mcq",
+      "name": { "en": "Preliminary Test: General Studies and Mental Ability", "te": null, "translationStatus": "pending" },
+      "questionCount": 150,
+      "durationHours": 2.5,
+      "maxMarks": 150,
+      "countsTowardMerit": false,
+      "note": "Screening objective test for short-listing to Mains.",
+      "items": [
+        { "unitId": "G1-PRE-01", "unitNumber": 1, "title": { "en": "Current Affairs – Regional, National & International", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Current Affairs – Regional, National & International.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-02", "unitNumber": 2, "title": { "en": "International Relations and Events", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "International Relations and Events.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-03", "unitNumber": 3, "title": { "en": "General Science; India’s Achievements in Science and Technology", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "General Science; India’s Achievements in Science and Technology.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-04", "unitNumber": 4, "title": { "en": "Environmental Issues & Disaster Management", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Environmental Issues: Disaster Management- Prevention and Mitigation Strategies.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-05", "unitNumber": 5, "title": { "en": "Economic and Social Development of India", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Economic and Social Development of India.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-06", "unitNumber": 6, "title": { "en": "World Geography, Indian Geography and Geography of Telangana State", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "World Geography, Indian Geography and Geography of Telangana state.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-07", "unitNumber": 7, "title": { "en": "History and Cultural Heritage of India", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "History and Cultural Heritage of India.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-08", "unitNumber": 8, "title": { "en": "Indian Constitution and Polity", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Indian Constitution and Polity.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-09", "unitNumber": 9, "title": { "en": "Governance and Public Policy in India", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Governance and Public Policy in India.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-10", "unitNumber": 10, "title": { "en": "Policies of Telangana State", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Policies of Telangana State.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-11", "unitNumber": 11, "title": { "en": "Society, Culture, Heritage, Arts and Literature of Telangana", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Society, Culture, Heritage, Arts and Literature of Telangana.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-12", "unitNumber": 12, "title": { "en": "Social Exclusion & Inclusive Policies", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Social Exclusion: Rights issues such as Gender, Caste, Tribe, Disability etc. and inclusive policies.", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-PRE-13", "unitNumber": 13, "title": { "en": "Logical Reasoning: Analytical Ability and Data Interpretation", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Logical Reasoning: Analytical Ability and Data Interpretation.", "te": null, "translationStatus": "pending" }] }
+      ]
+    },
+    {
+      "paperId": "G1-MAINS-ENG",
+      "stage": "mains_qualifying",
+      "paperType": "qualifying_descriptive",
+      "name": { "en": "General English (Qualifying Test – X Class Standard)", "te": null, "translationStatus": "pending" },
+      "questionCount": null,
+      "durationHours": 3,
+      "maxMarks": 150,
+      "countsTowardMerit": false,
+      "note": "Qualifying paper only; standard is that of S.S.C. (X Class).",
+      "items": [
+        { "unitId": "G1-ENG-01", "unitNumber": 1, "title": { "en": "Spotting Errors – Spelling; Punctuation", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Spotting Errors – Spelling; Punctuation", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-ENG-02", "unitNumber": 2, "title": { "en": "Fill in the blanks – Prepositions; Conjunctions; Verb tenses", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Fill in the blanks – Prepositions; Conjunctions; Verb tenses", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-ENG-03", "unitNumber": 3, "title": { "en": "Re-writing sentences – Active/Passive, Direct/Reported Speech, Vocabulary", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Re-writing sentences – Active and Passive voice; Direct & Reported Speech; Usage of Vocabulary", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-ENG-04", "unitNumber": 4, "title": { "en": "Jumbled sentences", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Jumbled sentences", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-ENG-05", "unitNumber": 5, "title": { "en": "Comprehension", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Comprehension", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-ENG-06", "unitNumber": 6, "title": { "en": "Précis Writing", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Précis Writing", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-ENG-07", "unitNumber": 7, "title": { "en": "Expansion", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Expansion", "te": null, "translationStatus": "pending" }] },
+        { "unitId": "G1-ENG-08", "unitNumber": 8, "title": { "en": "Letter Writing", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Letter Writing", "te": null, "translationStatus": "pending" }] }
+      ]
+    },
+    {
+      "paperId": "G1-MAINS-P1",
+      "stage": "mains_merit",
+      "paperType": "essay",
+      "name": { "en": "Paper-I: General Essay", "te": null, "translationStatus": "pending" },
+      "questionCount": null,
+      "durationHours": 3,
+      "maxMarks": 150,
+      "countsTowardMerit": true,
+      "note": "Write three Essays, selecting one from each Section compulsorily. Each Section contains three Questions. Each Essay carries 50 marks.",
+      "sections": [
+        {
+          "sectionId": "G1-P1-S1",
+          "title": { "en": "Section-I", "te": null, "translationStatus": "pending" },
+          "topics": [
+            { "en": "Contemporary Social Issues and Social Problems.", "te": null, "translationStatus": "pending" },
+            { "en": "Issues of Economic Growth and Justice.", "te": null, "translationStatus": "pending" }
+          ]
+        },
+        {
+          "sectionId": "G1-P1-S2",
+          "title": { "en": "Section-II", "te": null, "translationStatus": "pending" },
+          "topics": [
+            { "en": "Dynamics of Indian Politics.", "te": null, "translationStatus": "pending" },
+            { "en": "Historical and Cultural Heritage of India.", "te": null, "translationStatus": "pending" }
+          ]
+        },
+        {
+          "sectionId": "G1-P1-S3",
+          "title": { "en": "Section-III", "te": null, "translationStatus": "pending" },
+          "topics": [
+            { "en": "Developments in Science and Technology.", "te": null, "translationStatus": "pending" },
+            { "en": "Education and Human Resource Development.", "te": null, "translationStatus": "pending" }
+          ]
+        }
+      ]
+    },
+    {
+      "paperId": "G1-MAINS-P2",
+      "stage": "mains_merit",
+      "paperType": "descriptive",
+      "name": { "en": "Paper-II: History, Culture and Geography", "te": null, "translationStatus": "pending" },
+      "questionCount": null,
+      "durationHours": 3,
+      "maxMarks": 150,
+      "countsTowardMerit": true,
+      "parts": [
+        {
+          "partId": "G1-P2-I",
+          "partRoman": "I",
+          "title": { "en": "History and Culture of India, with special reference to Modern Period (1757 to 1947 A.D.)", "te": null, "translationStatus": "pending" },
+          "units": [
+            {
+              "unitId": "G1-P2-I-1",
+              "unitNumber": 1,
+              "title": { "en": "Ancient India: Indus, Vedic, Jainism/Buddhism, Art & Mauryan-Satavahana-Gupta Culture", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Early Indian Civilizations-Indus and Vedic; Emergence of Religious Movements in the sixth century BC - Jainism and Buddhism; Indo- Greek Art and Architecture – Gandhara, Mathura and Amaravathi Schools; Social and Cultural condition under the Mauryan, Satavahanas and Guptas.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-I-2",
+              "unitNumber": 2,
+              "title": { "en": "Medieval India & Deccan Composite Culture", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Advent of Islam and its impact on Indian Society – Nature and significance of Bhakti and Sufi Movements; Contribution of Kakatiya, and Vijayanagara rulers to Language, Literature, Art and Architecture: the contribution of Delhi Sultans and Mughals to Language, Literature, Art, Architecture and Fine Arts, Monuments; Emergence of Composite Culture in the Deccan and India.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-I-3",
+              "unitNumber": 3,
+              "title": { "en": "Establishment & Economic Impact of British Colonial Rule", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "The Establishment of British Colonial Rule in India: Carnatic Wars, Battle of Plassey, Anglo- Mysore, Anglo-Maratha and Anglo-Sikh Wars; Economic Impact of British Colonial Rule: Land Revenue Settlements in British India; Commercialization of Agriculture; Rise of Landless Agrarian Labour; Famines and Poverty; De-industrialization; Decline of Traditional Crafts; Drain of Wealth; Growth of Trade and Commerce- Economic Transformation of India; Railroads, Transport and Communication Network- Telegraph and Postal Services.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-I-4",
+              "unitNumber": 4,
+              "title": { "en": "Anti-British Uprisings, 1857, Socio-Religious & Anti-Caste Movements", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Anti – British uprisings: Tribal and Peasant revolts in the Nineteenth Century- Causes and Consequences of 1857 revolt. Factors responsible for the rise of Indian Nationalism; Rise and Growth of Socio- Religious and Anti-Caste Movements: Brahma Samaj, Arya Samaj, Aligarh Movement, Satya Shodak Samaj, Jotiba and Savithribhai Phule, Pandita Ramabai, Narayana Guru, Ayyankali, Annie Beasant; Non- Brahmin, Justice and Self-Respect Movements: Periyar, Mahatma Gandhi, Ambedkar and others.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-I-5",
+              "unitNumber": 5,
+              "title": { "en": "Three Phases of Indian Freedom Struggle (1885–1947)", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Three Phases of Indian Freedom Struggle, 1885-1947. The rise and growth of All India Kisan Sabha, Workers and Tribal movements; Issue of Gender and Women’s movement; Growth of Socialist and Communist Movements; Growth of Communalism; Independence and Partition of India.", "te": null, "translationStatus": "pending" }]
+            }
+          ]
+        },
+        {
+          "partId": "G1-P2-II",
+          "partRoman": "II",
+          "title": { "en": "History and Cultural Heritage of Telangana", "te": null, "translationStatus": "pending" },
+          "units": [
+            {
+              "unitId": "G1-P2-II-1",
+              "unitNumber": 1,
+              "title": { "en": "Ancient Telangana: Satavahanas, Ikshvakus and Vishnukundins", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "History and culture of Ancient Telangana – Satavahanas, Ikshvakus and Vishnukundins; Rise and growth of Jainism and Buddhism; Socio-Cultural Conditions- Language, Literature, Art and Architecture.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-II-2",
+              "unitNumber": 2,
+              "title": { "en": "Medieval Telangana: Kakatiyas, Velamas, Qutub Shahis & Protests", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Medieval Telangana and the emergence of composite culture - Kakatiyas and Velama kingdoms and their contribution to Socio- Cultural Development, Literature, Music, Dance, Art and Architecture; Qutub Shahis and their contribution to Telugu literature, art and architecture. Protest Movements against Kakatiyas and Qutub Shahis- Sammakka Sarakka and Sarvaipapanna.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-II-3",
+              "unitNumber": 3,
+              "title": { "en": "Asaf Jahi Dynasty, Salar Jung Reforms & 1857 in Hyderabad", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "The Establishment of Asaf Jahi Dynasty – Salar Jung Reforms and Modernization of Telangana; Socio- Economic development under the Nizams – Land Tenures and Social System, Jagirdars, Deshmukhs etc. and Vetti– British Paramountcy and Nizam- Revolt of 1857 in Hyderabad and the role of Turre Baz Khan; Socio- Economic Development during the rule of the sixth and seventh Nizams - Growth of Railways, Transport and Communication System, Establishment of Industries, Educational Institutions – Monuments of Asaf Jahi period.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-II-4",
+              "unitNumber": 4,
+              "title": { "en": "Socio-Cultural Awakening in Telangana", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Socio-Cultural Awaking in Telangana- Andhra Sarasvath Parishat – Literary and Library Movements; Establishment of Nizam Rashtra Andhra Jana Sangham – Andhra Mahasabha – Social Reform Movements -Brahma Samaj, Arya Samaj and Adi- Hindu and Dalit Movements, Role of Bhagyareddy Varma- Andhra Mahila Sabha and the growth of Women’s Movement. Role of Hyderabad State Congress and Vandemataram Movement.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-II-5",
+              "unitNumber": 5,
+              "title": { "en": "Peoples Movement against Nizam's Rule & Integration (1948)", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Peoples Movement against the Nizam’s Rule – Adivasi revolts – Ramji Gond and Kumaram Bheemu - Telangana Peasants Armed Struggle – Role of Andhra Mahasabha and the Communists – Majlis-Ittehadul-Muslimeen Party, Rajakars and Kasim Razvi – Police Action and the End of Nizam’s Rule – Integration of Hyderabad State into Indian Union.", "te": null, "translationStatus": "pending" }]
+            }
+          ]
+        },
+        {
+          "partId": "G1-P2-III",
+          "partRoman": "III",
+          "title": { "en": "Geography of India and Telangana", "te": null, "translationStatus": "pending" },
+          "units": [
+            {
+              "unitId": "G1-P2-III-1",
+              "unitNumber": 1,
+              "title": { "en": "India: Physiography, Climate, Soils, Minerals, Energy & Water", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "India – Physical setting, Physiography, Drainage, Climate- Mechanism of Monsoon, effect of El-Nino and La Niño, Rainfall variability- Floods and Drought, Soils, Vegetation and Wildlife-Degradation and Conservation Measures. Major Minerals and Energy Resources- distribution and conservation, Energy Crisis – role of non-conventional energy resources. Marine Resources – Economic significance, EEZ. Water resources – availability, problems of inter – state Water sharing, Conservation Measures.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-III-2",
+              "unitNumber": 2,
+              "title": { "en": "India: Agriculture, Industries, Transport, Trade, Population & Urbanisation", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Agriculture and Irrigation – Major Food and Non-Food crops, Agro Climatic Regions, Green Revolution, recent trends in Agriculture; Major Irrigation Projects and Command Area Development; Industries- Major Industries - Iron and Steel, Cotton Textiles, Cement, Sugar, Automobile, IT, & Food Processing Industries, Localisation Factors, Industrial Corridors & Economic Development; Transportation: Means of Transportation, Role of Road and Rail Network in Economic Development, Highways and Express Highways; Major Ports – changing trends and direction of India’s Trade - role of WTO; Strategic location of India in the Indian Ocean; Population – distribution, growth, Demographic characteristics, Demographic dividend and transition, HDI, Population problems and Policies. Urbanisation process- Spatial pattern, growth of Megacities, problems of Urban Growth and Policies, concept of Smart Cities.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-III-3",
+              "unitNumber": 3,
+              "title": { "en": "Telangana: Physical Setting, Rivers, Forests, Minerals & Power", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Geographical extent of Hyderabad State and present Telangana State Physical setting, Relief, Climate, Rivers, Soils, Forest cover and Wild life–distribution, depletion and conservation. Minerals and Energy resources - Coal, Iron and Limestone distribution. Thermal and Hydro Power Projects – Problems and Prospects.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-III-4",
+              "unitNumber": 4,
+              "title": { "en": "Telangana: Agriculture, Irrigation, Industries, Transport & Tribal Demography", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Agriculture- Rainfed/Dry land Agriculture, Drought prone areas and Mitigation Measures. Sources of Irrigation: Canals, Tanks and Wells, Depletion of Ground Water and its conservation- Mission Kakatiya. Industries – Cement, Sugar, Pharma, Electronic, Tourism, IT, ITIR, SEZs. Handicrafts and Household Industries and their problems. Road and Rail Network distribution and role in Economic Development. Population - distribution, growth, density, demographic characteristics (sex ratio, age, literacy, etc.,) Tribal Population - distribution, problems of Tribal areas and policies for Tribal Area Development.", "te": null, "translationStatus": "pending" }]
+            },
+            {
+              "unitId": "G1-P2-III-5",
+              "unitNumber": 5,
+              "title": { "en": "Urbanisation in Telangana & Evolution of Hyderabad Megapolis", "te": null, "translationStatus": "pending" },
+              "rawTopics": [{ "en": "Urbanisation in Telangana State, Spatio-temporal changes, Urban Growth and Migration. Evolution and phases of Urban Growth of Hyderabad, transformation from historical to modern cosmopolitan Megapolis, Primacy of Hyderabad in Telangana State, City structure, Industries and Industrial estates, urban infrastructure and transport - ORR and Metro - Problems and Planning - role of GHMC and HUDA (Metropolitan Development Plan – 2031, HMDA), Hyderabad as a Tourist Centre and Global city.", "te": null, "translationStatus": "pending" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "paperId": "G1-MAINS-P3",
+      "stage": "mains_merit",
+      "paperType": "descriptive",
+      "name": { "en": "Paper-III: Indian Society, Constitution and Governance", "te": null, "translationStatus": "pending" },
+      "questionCount": null,
+      "durationHours": 3,
+      "maxMarks": 150,
+      "countsTowardMerit": true,
+      "parts": [
+        {
+          "partId": "G1-P3-I",
+          "partRoman": "I",
+          "title": { "en": "Indian Society, Structure, Issues and Social Movements", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P3-I-1", "unitNumber": 1, "title": { "en": "Indian Society: Salient Features & Diversity", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Indian Society: Salient features, Unity in Diversity; Family, Marriage, Kinship, Caste, Tribe, Religion, Language; Rural – Urban continuum; Multi-culturalism.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-I-2", "unitNumber": 2, "title": { "en": "Social Exclusion and Vulnerable Groups", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Social Exclusion and Vulnerable Groups: Scheduled Castes, Scheduled Tribes, Backward Classes, Minorities, Women, Children, Aged and Disabled.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-I-3", "unitNumber": 3, "title": { "en": "Social Issues in India", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Social Issues: Poverty; Unemployment, Child Labour, Violence against Women; Regionalism; Communalism and Secularism; Corruption; Caste Conflicts, Problems of Agricultural Labour; Urbanization; Development and Displacement; Environmental Degradation; Sustainable Development; Population Explosion; Agrarian Distress; Migration.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-I-4", "unitNumber": 4, "title": { "en": "Social Issues & Social Movements in Telangana", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "(a) Social Issues in Telangana: Vetti; Jogini and Devadasi System; Girl Child; Flourosis; Child Labour; Migrant Labour; Child Marriages. (b) Social Movements in Telangana.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-I-5", "unitNumber": 5, "title": { "en": "Social Policies and Programmes in India and Telangana", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Social Policies and Programmes in India and Telangana: Policies for Women, Children, Aged and Disabled; Policies for Scheduled Castes, Scheduled Tribes, Backward Classes and Minorities; Environmental Policy; Population Policy; Policy on Education; Policy on Health; Poverty Alleviation Programmes; Welfare Schemes for Scheduled Castes, Scheduled Tribes, Backward Classes, Women, Children, Minorities, Aged and Disabled.", "te": null, "translationStatus": "pending" }] }
+          ]
+        },
+        {
+          "partId": "G1-P3-II",
+          "partRoman": "II",
+          "title": { "en": "Constitution of India", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P3-II-1", "unitNumber": 1, "title": { "en": "Evolution of Indian Constitution, Preamble & Basic Structure", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Evolution of Indian Constitution: Role of the Drafting Committee; Constitutional Philosophy and Preamble; Salient features & Basic Structure; Amendments.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-II-2", "unitNumber": 2, "title": { "en": "Fundamental Rights, DPSP & Fundamental Duties", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Fundamental Rights: Nature and Scope; Expanding horizons of Fundamental Rights; Enforceability against State and others; Welfare State and Distributive Justice under the Constitution; Directive Principles of State Policy - Rule of Law and Fundamental Duties.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-II-3", "unitNumber": 3, "title": { "en": "System of Government: Union & State Executive and Legislatures", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "System of Government: Parliamentary system, Central Government: President, Prime Minister & Council of Ministers; Parliament: Powers and Functions; State Government: Governor, Chief Minister & Council of Ministers; Legislature: Powers and Functions, Legislative Privileges.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-II-4", "unitNumber": 4, "title": { "en": "Judicial System in India", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Judicial System in India: Supreme Court, High Courts & Administrative Tribunals; Subordinate Judiciary; Judicial Review and Judicial Activism; Independence of Judiciary and Judicial Accountability.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-II-5", "unitNumber": 5, "title": { "en": "Federal System, 73rd/74th Amendments & Inter-State Water Disputes", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Federal system: Centre-State Relations- Issues and Challenges pertaining to the Federal Structure; Local Self-Government 73rd and 74th Constitutional Amendments for sharing of powers - Panchayat Raj and Municipal Institutions; Resolution of Inter-State disputes with reference to Water Disputes- Challenges of Implementation.", "te": null, "translationStatus": "pending" }] }
+          ]
+        },
+        {
+          "partId": "G1-P3-III",
+          "partRoman": "III",
+          "title": { "en": "Governance", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P3-III-1", "unitNumber": 1, "title": { "en": "Governance at Union Level, Constitutional Bodies & Parliamentary Committees", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Governance and Good Governance, E-Governance-Applications and Models; Governance at Union level- Cabinet Secretariat, Prime Minister's Office (PMO), Central Secretariat, Ministries and Departments; Constitutional bodies-Finance Commission, Election Commission, Union Public Service Commission, Comptroller and Auditor General of India, National Human Rights Commission, National Commissions for SCs/ST/Minorities and Women; Parliamentary Committees- Estimates Committee, Public Accounts Committee, Committee on Public Undertakings.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-III-2", "unitNumber": 2, "title": { "en": "State & District Governance, Devolution & Administrative Control", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Governance at State and District levels-Secretariat and Directorates and their relationships; District Administration-Role of Collector, Institutions of Rural and Urban Governance-Powers and Functions, Systems for delivery of Services; Cooperatives, State Finance Commission; Devolution of Powers and Finances-Issues and Challenges. Development Corporations for SCs, STs, B.Cs, Minorities and Disabled Welfare; Control over Administration-Legislative, Executive and Judicial Control.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-III-3", "unitNumber": 3, "title": { "en": "Development Programmes, Participatory Growth & Social Rights", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Programmes, Agencies and Institutions working for the development of Urban and Rural Areas; People Centred Participatory Development; Poverty Alleviation Programmes; Women Empowerment and Inclusive Growth; Rights related to Health, Food Security and Education-Issues and Challenges.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-III-4", "unitNumber": 4, "title": { "en": "Development Debates: State, Market, Civil Society, SHGs & PPP", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Debates on Development and Development Processes; State and Provision of Services; State and Market; Involvement of Civil Society-Community Based Organizations (CBOs) and NGOs; Self- Help Groups, (SHGs), Charities and Stakeholders, Public-Private Partnerships (PPP); Corporate Social Responsibility.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P3-III-5", "unitNumber": 5, "title": { "en": "Ethics in Administration, Anti-Corruption & RTI Act 2005", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Ethics and Values of Administration; Neutrality of Civil Services, Committed Bureaucracy, Politician and Civil Servant Relations; Citizen Charters, Gender Sensitization; Transparency and Accountability of Administration; Prevention of Corruption in Administration- Central Vigilance Commission, Central Bureau of Investigation, Lokpal, Lokayuktha, ACB and Consumer Protection Mechanisms; Application and Impact of Right to Information Act-2005; Administrative Reforms.", "te": null, "translationStatus": "pending" }] }
+          ]
+        }
+      ]
+    },
+    {
+      "paperId": "G1-MAINS-P4",
+      "stage": "mains_merit",
+      "paperType": "descriptive",
+      "name": { "en": "Paper-IV: Economy and Development", "te": null, "translationStatus": "pending" },
+      "questionCount": null,
+      "durationHours": 3,
+      "maxMarks": 150,
+      "countsTowardMerit": true,
+      "parts": [
+        {
+          "partId": "G1-P4-I",
+          "partRoman": "I",
+          "title": { "en": "Indian Economy and Development", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P4-I-1", "unitNumber": 1, "title": { "en": "National Income: Concepts, Measurement & Sectoral Trends", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "National Income -Concepts and Measurement of National Income- Nominal and Real Income; Structure and growth of Indian economy – Sectoral trends in National Income of India", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-I-2", "unitNumber": 2, "title": { "en": "Poverty and Unemployment", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Poverty and Unemployment: Concepts of Poverty - Income-based Poverty, non-income Poverty- capability approach (Human Poverty Index), Measurement of Poverty and trends in Poverty; Concepts, estimates and trends of Unemployment", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-I-3", "unitNumber": 3, "title": { "en": "Money and Banking", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Money and Banking: Money supply, Structure of Indian Banking and non-banking financial institutions; Reforms in Banking sector; Regulation of credit by RBI", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-I-4", "unitNumber": 4, "title": { "en": "Public Finance & Union Budget", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Public Finance: Tax structure, Central and state taxes; Government expenditure in revenue and capital account; Public debt: composition- internal and external debt; Monetary Policy, Fiscal Policy; Union Budget: Budget Analysis.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-I-5", "unitNumber": 5, "title": { "en": "Planning, NITI Aayog & LPG Reforms", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Planning in Indian economy: Objectives, Priorities, Strategies, Achievements of Five Year Plans; 12th FYP - Inclusive growth; NITI Aayog; Liberalization, Privatisation, Globalisation: Features and Implications.", "te": null, "translationStatus": "pending" }] }
+          ]
+        },
+        {
+          "partId": "G1-P4-II",
+          "partRoman": "II",
+          "title": { "en": "Telangana Economy", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P4-II-1", "unitNumber": 1, "title": { "en": "Historical Backdrop, GSDP Growth, Per Capita Income & Inequalities", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Telangana economy in Hyderabad State (Agriculture, Industry and Trade); Telangana economy in United AP (1956-2014)- Deprivation and Under development; Structure and Growth of Telangana economy: Sectoral trends in GSDP; Per capita income; Income inequalities and Poverty.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-II-2", "unitNumber": 2, "title": { "en": "Human Resources, Demographic Transition & Social Sector", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Human resources: Demographic Structure and Transition, Demographic dividend, (sex ratio, fertility rate, mortality rates); Literacy and Occupation structure: Social Sector – Education and Health", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-II-3", "unitNumber": 3, "title": { "en": "Land Reforms in Telangana (I & II Generation)", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Land reforms: I generation (1947-1970) and II generation land reforms (1970 onwards)- Abolition of Intermediaries: Zamindari, Jagirdari and Inamdari -Tenancy Reforms: Land ceiling; Land alienation in Scheduled areas; Impact of land reforms.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-II-4", "unitNumber": 4, "title": { "en": "Telangana Agriculture and Allied Sectors", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Agriculture and Allied sectors: Trends in share of crop and allied sectors in GSDP; Distribution of land holdings; Trends in Irrigation; Problems of dry land Agriculture; Dependence on Agriculture; Cropping pattern Trends; Trends in productivity; Agricultural Credit, Extension and Marketing; Cooperatives and Producer Companies", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-II-5", "unitNumber": 5, "title": { "en": "Telangana Industry, MSMEs, Service Sectors & ICT Policy", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Industry and Service sectors: Industrial development; Structure and growth of industrial sector, Micro Small and Medium Enterprises (MSME) sector, Revival of sick industries; Industrial infrastructure- Power; Industrial Policy of Telangana; Structure and growth of service sector; employment trends in Industry and Service sectors; Information and Communication Technology (ICT) Policy of Telangana.", "te": null, "translationStatus": "pending" }] }
+          ]
+        },
+        {
+          "partId": "G1-P4-III",
+          "partRoman": "III",
+          "title": { "en": "Development and Environmental Problems", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P4-III-1", "unitNumber": 1, "title": { "en": "Environment vs Development & Policy Instruments", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Environment vs Development: Definition of Environment, Environmentalism; Environmental Protection Policy, Environmental Policy Instruments.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-III-2", "unitNumber": 2, "title": { "en": "Natural Resources: Forests, Water, Land & Mining", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Natural resources: Forest resources- Commercialization of forests - Forest Acts vs Forest dwellers/ users; Water: surface water and groundwater, competing demand for water - drinking, industrial and agriculture; Land resources: competing uses of land- food, feed, fuel, and fibre; Mining and Environment; Sustainability of natural resources.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-III-3", "unitNumber": 3, "title": { "en": "Ecosystems and Biodiversity", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Eco systems and Bio-diversity: Ecology and Eco-system; Food chains in Eco systems, Typology of eco system; Bio diversity and its conservation, Types of Bio diversity, threat to Bio diversity.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-III-4", "unitNumber": 4, "title": { "en": "Environmental Pollution and Solid Waste Management", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Environment pollution and solid waste management, types of solid waste, factors affecting solid waste generation, impact of solid waste, recycling and reuse.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P4-III-5", "unitNumber": 5, "title": { "en": "Global Environmental Issues, Climate Change & Sustainable Development", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Global Environment Issues: Climate Change, Global Warming and its impact, Sustainable Development.", "te": null, "translationStatus": "pending" }] }
+          ]
+        }
+      ]
+    },
+    {
+      "paperId": "G1-MAINS-P5",
+      "stage": "mains_merit",
+      "paperType": "descriptive",
+      "name": { "en": "Paper-V: Science & Technology and Data Interpretation", "te": null, "translationStatus": "pending" },
+      "questionCount": null,
+      "durationHours": 3,
+      "maxMarks": 150,
+      "countsTowardMerit": true,
+      "parts": [
+        {
+          "partId": "G1-P5-I",
+          "partRoman": "I",
+          "title": { "en": "The role and impact of Science and Technology", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P5-I-1", "unitNumber": 1, "title": { "en": "Classical & Emerging S&T for National Development", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Classical and Emerging areas of Science & Technology: Value addition by Science & Technology, Current Science & Technology developments in India and importance of Science & Technology as an engine for National Development; Industrial development & Urbanization.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-I-2", "unitNumber": 2, "title": { "en": "National S&T Policy, ICT, Robotics & Nanotechnology", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "National Policy of Science & Technology: changes in Policy from time to time: Technology missions - ICT: Basics in Computers, Robotics, Nano technology and Communication.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-I-3", "unitNumber": 3, "title": { "en": "Indian Space Programme: INSAT, IRS, EDUSAT & Chandrayaan", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Space program in India and its applications with special reference to industrial, agricultural and other rural development activities, INSAT, IRS systems, EDUSAT and Chandrayaan-1 and future programme.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-I-4", "unitNumber": 4, "title": { "en": "Space Applications & Natural/Manmade Disaster Management", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Application of Space Technology in India with references to Education, Agriculture and Industry. Climatic change, Floods, Cyclone, Tsunami, Natural and Manmade Disaster Management.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-I-5", "unitNumber": 5, "title": { "en": "Energy Resources, Renewables & Energy Security", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Energy Resources: Energy demands, Indian energy scenario- hydel, thermal and nuclear. Importance of renewable resources - Solar, Wind, small/Mini/Micro hydel, Biomass, waste based, geothermal, tidal & fuel cells. Energy security - Role of Science & Technology, Bio-fuel cultivation and extraction.", "te": null, "translationStatus": "pending" }] }
+          ]
+        },
+        {
+          "partId": "G1-P5-II",
+          "partRoman": "II",
+          "title": { "en": "Modern Trends in application of knowledge of Science", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P5-II-1", "unitNumber": 1, "title": { "en": "Crop Science & Utility of Plants", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Crop Science in India; Characteristics of Plants - Crop plants, Forest species, Medicinal Aromatic plants, Useful and Harmful plants and utility for mankind.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-II-2", "unitNumber": 2, "title": { "en": "Biotechnology, Genetic Engineering & Stem Cell Research", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Concept of Biotechnology and application of genetic engineering and Stem Cell Research. Biotechnology in Agriculture (bio-fertilizers, bio - pesticides, bio- fuels, tissue culture, cloning) and Environment (Biotechnology in Environmental cleanup process)", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-II-3", "unitNumber": 3, "title": { "en": "Food Biotechnology, Organic Farming & Safe Drinking Water", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Food bio-technology, Food safety and Food quality standards, Food Laws and Regulations. Recent trends in organic farming and farm mechanization. Safe Drinking Water – Defluoridation and other Techniques.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-II-4", "unitNumber": 4, "title": { "en": "Microbial Infections & Outbreak Prevention", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Microbial infections; Introduction to bacterial, viral, protozoal and fungal infections. Basic knowledge of infections caused by different groups of micro organisms- diarrhoea, dysentery, cholera, tuberculosis, malaria, viral infections like HIV, encephalitis, chikungunya, bird flu- preventive measures during out breaks.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-II-5", "unitNumber": 5, "title": { "en": "Immunity and Vaccines (Traditional & Modern)", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Vaccines: Introduction to immunity, Fundamental concepts in vaccination and traditional methods of vaccine production (production of DPT and Rabies vaccine), Production of modern vaccines (production of Hepatitis Vaccine).", "te": null, "translationStatus": "pending" }] }
+          ]
+        },
+        {
+          "partId": "G1-P5-III",
+          "partRoman": "III",
+          "title": { "en": "Data Interpretation and Problem Solving", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P5-III-1", "unitNumber": 1, "title": { "en": "Data Analysis: Graphs, Charts & Conclusions", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Data Analysis – Analytical Interpretation of statistical Data, Study of Graphs and Charts - Bar graphs, Line graphs and Pie- charts and drawing conclusions.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-III-2", "unitNumber": 2, "title": { "en": "Tabular/Diagrammatical Data, Probability & Logical Reasoning", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Problems based on Tabular and Diagrammatical Data - Problems based on Probability Logical Reasoning, Analytical and Mental ability.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-III-3", "unitNumber": 3, "title": { "en": "Quantitative Aptitude: Sequences, Averages, Ratio & Profit/Loss", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Quantitative Aptitude – Number Sequences, Series, Averages, Number Systems, Ratio and Proportion, Profit and Loss.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-III-4", "unitNumber": 4, "title": { "en": "Time & Work, Speed-Time-Distance, Simple Interest & Critical Reasoning", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Time and Work, Speed -Time – Distance, Simple Interest, Analytical and Critical reasoning.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P5-III-5", "unitNumber": 5, "title": { "en": "Structured Decision Making and Problem Solving", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Decision Making and Problem Solving: A duly structured situation will be presented to the candidates and they will be asked to analyze and suggest their own solution to the problem arising out of situations.", "te": null, "translationStatus": "pending" }] }
+          ]
+        }
+      ]
+    },
+    {
+      "paperId": "G1-MAINS-P6",
+      "stage": "mains_merit",
+      "paperType": "descriptive",
+      "name": { "en": "Paper-VI: Telangana Movement and State Formation", "te": null, "translationStatus": "pending" },
+      "questionCount": null,
+      "durationHours": 3,
+      "maxMarks": 150,
+      "countsTowardMerit": true,
+      "parts": [
+        {
+          "partId": "G1-P6-I",
+          "partRoman": "I",
+          "title": { "en": "The idea of Telangana (1948-1970)", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P6-I-1", "unitNumber": 1, "title": { "en": "Historical Background, Mulki Rules (1919/1935) & 1948–52 Policies", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Historical Background: Telangana as a distinctive cultural unit in Hyderabad Princely State, its geographical, cultural, socio, political and economic features- People of Telangana- castes, tribes, religion, arts, crafts, languages, dialects, fairs, festivals and important places in Telangana. Administration in Hyderabad Princely State and Administrative Reforms of Salar Jung and Origins of the issue of Mulkis-Non-Mulkis; Employment and Civil Services Rules under Mir Osman Ali Khan, VII Nizam’s Farman of 1919 and Definition of Mulki - Establishment of Nizam’s Subjects League known as the Mulki League 1935 and its Significance; Merger of Hyderabad State into Indian Union in 1948; Employment Policies under Military Rule and Vellodi, 1948-1952; Violation of Mulki-Rules and Its Implications.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-I-2", "unitNumber": 2, "title": { "en": "Popular Ministry (1952), Mulki Agitation, SRC (1953) & Ambedkar's Views", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Hyderabad State in Independent India- Formation of Popular Ministry under Burgula Ramakrishna Rao and 1952 Mulki-Agitation; Demand for Employment of Local people and City College Incident- Its importance. Justice Jagan Mohan Reddy Committee Report, 1953 – Initial debates and demand for Telangana State-Reasons for the Formation of States Reorganization Commission (SRC) under Fazal Ali in 1953-Main Provisions and Recommendations of SRC-Dr. B. R. Ambedkar’s views on SRC and smaller states.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-I-3", "unitNumber": 3, "title": { "en": "Formation of AP (1956), Gentlemen's Agreement, TRC & Post-1970 Scenario", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Formation of Andhra Pradesh, 1956: Gentlemen’s Agreement - its Provisions and Recommendations; Telangana Regional Committee, Composition and Functions-Violation of Safeguards-Migration from Coastal Andhra Region and its Consequences; Post-1970 Development Scenario in Telangana- Agriculture, Irrigation, Power, Education, Employment, Medical and Health etc.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-I-4", "unitNumber": 4, "title": { "en": "1969 Jai Telangana Agitation & Role of Students/Employees", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Violation of Employment and Service Rules: Origins of Telangana Agitation- Protest in Kothagudem and other places, Fast unto Death by Ravindranath; 1969 Agitation for Separate Telangana. Role of Intellectuals, Students, Employees in Jai Telangana Movement.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-I-5", "unitNumber": 5, "title": { "en": "Telangana Praja Samithi, All Party Accord, G.O. 36 & 8/5-Point Formulas", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Formation of Telangana Praja Samithi and Course of Movement - the Spread of Telangana Movement- Major Events, Leaders and Personalities- All Party Accord – G.O. 36 - Suppression of Telangana Movement and its Consequences-The Eight Point and Five-Point Formulas-Implications.", "te": null, "translationStatus": "pending" }] }
+          ]
+        },
+        {
+          "partId": "G1-P6-II",
+          "partRoman": "II",
+          "title": { "en": "Mobilisational phase (1971 -1990)", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P6-II-1", "unitNumber": 1, "title": { "en": "Jai Andhra, Six Point Formula (1973), Art. 371-D & G.O. 610 (1985)", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Court Judgements on Mulki Rules- Jai Andhra Movement and its Consequences- Six Point Formula 1973, and its Provisions; Article 371-D, Presidential Order, 1975- Officers (Jayabharat Reddy) Committee Report- G.O. 610 (1985); its Provisions and Violations- Reaction and Representations of Telangana Employees", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-II-2", "unitNumber": 2, "title": { "en": "Naxalite Movement, Jagityala-Siricilla Struggles & Adivasi Resistance", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Rise and Spread of Naxalite Movement, causes and consequences - Anti-Landlord Struggles in Jagityala-Siricilla, North Telangana; Rytu-Cooli Sanghams; Alienation of Tribal Lands and Adivasi Resistance- Jal, Jungle, and Zamin.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-II-3", "unitNumber": 3, "title": { "en": "1980s Regional Parties, 'Telugu Jathi' & Dominant Culture Impact", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Rise of Regional Parties in 1980’s and Changes in the Political, Socio-Economic and Cultural fabric of Telangana- Notion of Telugu Jathi and suppression of Telangana identity- Expansion of new economy in Hyderabad and other parts of Telangana; Real Estate, Contracts, Finance Companies; Film, Media and Entertainment Industry; Corporate Education and Hospitals etc; Dominant Culture and its implications for Telangana self respect, Dialect, Language and Culture.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-II-4", "unitNumber": 4, "title": { "en": "1990s LPG Policies, Disparities, Madiga Dandora & Tudum Debba", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Liberalization and Privatisation Policies in 1990’s and their consequences - Emergence of regional disparities and imbalances in political power, administration, education, employment – Madiga Dandora and Tudum Debba movement – Agrarian crisis and decline of Handicrafts in Telangana and its impact on Telangana Society and economy.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-II-5", "unitNumber": 5, "title": { "en": "Quest for Telangana Identity & Intellectual Debates", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Quest for Telangana identity-intellectual discussions and debates- political and ideological efforts – Growth of popular unrest against regional disparities, discrimination and under development of Telangana.", "te": null, "translationStatus": "pending" }] }
+          ]
+        },
+        {
+          "partId": "G1-P6-III",
+          "partRoman": "III",
+          "title": { "en": "Towards Formation of Telangana State (1991-2014)", "te": null, "translationStatus": "pending" },
+          "units": [
+            { "unitId": "G1-P6-III-1", "unitNumber": 1, "title": { "en": "Civil Society Awakening, Bhuvanagiri Sabha & Warangal Declaration", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Public awakening and Intellectual reaction against discrimination- formation of Civil society organisation, Articulation of separate Telangana Identity; Initial organisations raised the issues of separate Telangana; Telangana Information Trust - Telangana Aikya Vedika, Bhuvanagiri Sabha - Telangana Jana Sabha, Telangana Maha Sabha - Warangal Declaration - Telangana Vidyavanthula Vedika; etc., Efforts of Telangana Congress & BJP in highlighting the issue.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-III-2", "unitNumber": 2, "title": { "en": "TRS (2001), Girglani Committee, Free-Zone Agitation & Political JAC (2009)", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Establishment of Telangana Rashtra Samithi in 2001, Political Realignment and Electoral Alliances in 2004 and later Phase of Telangana Movement – TRS in UPA- Girgliani Committee- Telangana Employees Joint Action Committee - Pranab Mukherjee Committee- 2009-Elections-Alliances- Telangana in Election Manifestos- The agitation against Hyderabad as Free-zone - and Demand for separate Statehood- Fast-Unto-Death by K.Chandra Shekar Rao-Formation of Political Joint Action Committee (2009)", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-III-3", "unitNumber": 3, "title": { "en": "Role of Political Parties, Dalit-Bahujan Sanghams & Grassroots JACs", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Role of Political Parties-TRS, Congress, B.J.P., Left parties, T.D.P., M.I.M and other political parties such as Telangana Praja Front, Telangana United Front etc., Dalit-Bahujan Sanghams and Grass roots Movement organisations - Other Joint Action Committees and popular protests- Suicides for the cause of Telangana.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-III-4", "unitNumber": 4, "title": { "en": "Cultural Revivalism, Sakalajanula Samme & Million March", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Cultural Revivalism in Telangana, other symbolic expressions in Telangana Movement- Literary forms- performing arts and other cultural expressions- writers, poets, singers, intellectuals, Artists, Journalists, Students, Employees, Advocates, Doctors, NRIs, women, Civil society groups, organised and unorganised sectors, castes, communities and other social groups in transforming the agitation into a mass movement - Intensification of Movement, Forms of Protest and Major events: Sakalajanula Samme, Non-Cooperation Movement; Million March, etc.", "te": null, "translationStatus": "pending" }] },
+            { "unitId": "G1-P6-III-5", "unitNumber": 5, "title": { "en": "Parliamentary Process, Sri Krishna Committee & AP Reorganisation Act 2014", "te": null, "translationStatus": "pending" }, "rawTopics": [{ "en": "Parliamentary Process; UPA Government's stand on Telangana- All-Party Meeting- Anthony Committee- Statements on Telangana by Central Home Minister - Sri Krishna Committee Report and its Recommendations, AP Assembly and Parliamentary proceedings on Telangana, Declaration of Telangana State in Parliament, Andhra Pradesh State Reorganization Act, 2014- Elections and victory of Telangana Rashtra Samithi and the first Government of Telangana State.", "te": null, "translationStatus": "pending" }] }
+          ]
+        }
+      ]
+    }
+  ]
+}
