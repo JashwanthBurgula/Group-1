@@ -362,58 +362,87 @@ export default function MainsPage() {
                   General English (X Class Standard — Qualifying Drill)
                 </h2>
                 <p className="text-xs text-slate-600">
-                  Practice error spotting, prepositions, voice, reported speech, and administrative vocabulary.
+                  Pick any option to see the correct answer & explanation right away.
                 </p>
               </div>
             </div>
-            <button
-              type="button"
-              onClick={() => setEngChecked((v) => !v)}
-              className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-teal-700"
-            >
-              {engChecked ? "Hide Answers" : "Check English Drills"}
-            </button>
+            <div className="flex gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setEngPicks({});
+                  setEngChecked(false);
+                }}
+                className="rounded-lg border border-slate-300 px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50"
+              >
+                Reset Drills
+              </button>
+              <button
+                type="button"
+                onClick={() => setEngChecked((v) => !v)}
+                className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-teal-700"
+              >
+                {engChecked ? "Hide Unanswered" : "Reveal All Answers"}
+              </button>
+            </div>
           </div>
 
-          {GENERAL_ENGLISH_DRILLS.map((item, idx) => (
-            <div key={item.id} className="rounded-xl border border-slate-200 bg-white p-4 space-y-3">
-              <div className="text-xs font-bold text-teal-700">
-                #{idx + 1} · {item.category}
-              </div>
-              <p className="text-sm font-semibold text-slate-900">{item.prompt}</p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                {item.options.map((opt, oIdx) => {
-                  const picked = engPicks[item.id] === oIdx;
-                  const isAns = oIdx === item.correctIndex;
-                  let cls = "border-slate-200 bg-white hover:border-teal-400";
-                  if (engChecked) {
-                    if (isAns) cls = "border-emerald-500 bg-emerald-50 font-semibold";
-                    else if (picked) cls = "border-rose-400 bg-rose-50";
-                  } else if (picked) {
-                    cls = "border-teal-600 bg-teal-50";
-                  }
-                  return (
-                    <button
-                      key={oIdx}
-                      type="button"
-                      disabled={engChecked}
-                      onClick={() => setEngPicks((prev) => ({ ...prev, [item.id]: oIdx }))}
-                      className={`flex items-center justify-between rounded-lg border px-3 py-2 text-left text-xs sm:text-sm ${cls}`}
-                    >
-                      <span>{opt}</span>
-                      {engChecked && isAns && <CheckCircle2 className="h-4 w-4 text-emerald-600" />}
-                      {engChecked && picked && !isAns && <XCircle className="h-4 w-4 text-rose-600" />}
-                    </button>
-                  );
-                })}
-              </div>
-              {engChecked && (
-                <div className="text-xs text-slate-700 bg-slate-50 rounded-lg p-2.5 border border-slate-200">
-                  <strong>Explanation:</strong> {item.explanation}
+          {GENERAL_ENGLISH_DRILLS.map((item, idx) => {
+            const userPick = engPicks[item.id];
+            const revealed = engChecked || userPick !== undefined;
+            const isCorrect = userPick === item.correctIndex;
+            return (
+              <div key={item.id} className="rounded-xl border border-slate-200 bg-white p-4 space-y-3">
+                <div className="text-xs font-bold text-teal-700">
+                  #{idx + 1} · {item.category}
                 </div>
-              )}
-            </div>
-          ))}
+                <p className="text-sm font-semibold text-slate-900">{item.prompt}</p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  {item.options.map((opt, oIdx) => {
+                    const picked = userPick === oIdx;
+                    const isAns = oIdx === item.correctIndex;
+                    let cls = "border-slate-200 bg-white hover:border-teal-400";
+                    if (revealed) {
+                      if (isAns) cls = "border-emerald-500 bg-emerald-50 font-semibold text-emerald-950 ring-1 ring-emerald-500";
+                      else if (picked) cls = "border-rose-500 bg-rose-50 text-rose-950 ring-1 ring-rose-400";
+                      else cls = "border-slate-200 bg-slate-50/60 text-slate-500";
+                    }
+                    return (
+                      <button
+                        key={oIdx}
+                        type="button"
+                        disabled={revealed}
+                        onClick={() => setEngPicks((prev) => ({ ...prev, [item.id]: oIdx }))}
+                        className={`flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-xs sm:text-sm ${cls}`}
+                      >
+                        <span>{opt}</span>
+                        {revealed && isAns && <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />}
+                        {revealed && picked && !isAns && <XCircle className="h-4 w-4 shrink-0 text-rose-600" />}
+                      </button>
+                    );
+                  })}
+                </div>
+                {revealed && (
+                  <div
+                    className={`text-xs rounded-lg p-3 border ${
+                      isCorrect
+                        ? "border-emerald-300 bg-emerald-50/80 text-emerald-950"
+                        : "border-rose-300 bg-rose-50/70 text-slate-900"
+                    }`}
+                  >
+                    <div className="font-bold mb-0.5">
+                      {isCorrect
+                        ? "Correct!"
+                        : userPick !== undefined
+                        ? `Wrong Choice — Correct Answer: "${item.options[item.correctIndex]}"`
+                        : `Correct Answer: "${item.options[item.correctIndex]}"`}
+                    </div>
+                    <div className="text-slate-700">{item.explanation}</div>
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       )}
     </div>

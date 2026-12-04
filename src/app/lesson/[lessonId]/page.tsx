@@ -395,7 +395,7 @@ export default function LessonPage({ params }: { params: Promise<{ lessonId: str
             <div>
               <h2 className="text-base font-bold text-slate-900">Quick Check (Un-gated Recall Drill)</h2>
               <p className="text-xs text-slate-600">
-                Verify your understanding before attempting the 70% Mastery Gate Quiz.
+                Click any option to see the correct answer and explanation immediately.
               </p>
             </div>
             {!qcSubmitted ? (
@@ -445,7 +445,7 @@ export default function LessonPage({ params }: { params: Promise<{ lessonId: str
                   Mastery Gate Quiz (Pass ≥ {lesson.steps.lessonQuiz.passingScorePercent}%)
                 </h2>
                 <p className="text-xs text-slate-600">
-                  Scoring 70%+ unlocks the next lesson and adds this lesson&apos;s flashcards to Spaced Repetition.
+                  Your first choice locks and shows the correct answer immediately so you learn right away. Score ≥70% and submit to unlock the next lesson.
                 </p>
               </div>
             </div>

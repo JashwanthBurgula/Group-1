@@ -26,6 +26,7 @@ export default function TestsPage() {
   const [marked, setMarked] = useState<Record<string, boolean>>({});
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [negativeMarking, setNegativeMarking] = useState(false);
+  const [instantLearnMode, setInstantLearnMode] = useState(true);
   const [submitted, setSubmitted] = useState(false);
   const [summary, setSummary] = useState<{
     score: number;
@@ -151,15 +152,26 @@ export default function TestsPage() {
               crosswalk objective packs.
             </p>
           </div>
-          <label className="inline-flex items-center gap-2 rounded-xl bg-slate-800 px-3.5 py-2 text-xs font-semibold border border-slate-700 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={negativeMarking}
-              onChange={(e) => setNegativeMarking(e.target.checked)}
-              className="rounded"
-            />
-            <span>Simulate -1/3 Negative Marking</span>
-          </label>
+          <div className="flex flex-wrap gap-2">
+            <label className="inline-flex items-center gap-2 rounded-xl bg-slate-800 px-3.5 py-2 text-xs font-semibold border border-slate-700 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={instantLearnMode}
+                onChange={(e) => setInstantLearnMode(e.target.checked)}
+                className="rounded"
+              />
+              <span>Instant Feedback (Show Answer on Pick)</span>
+            </label>
+            <label className="inline-flex items-center gap-2 rounded-xl bg-slate-800 px-3.5 py-2 text-xs font-semibold border border-slate-700 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={negativeMarking}
+                onChange={(e) => setNegativeMarking(e.target.checked)}
+                className="rounded"
+              />
+              <span>Simulate -1/3 Negative Marking</span>
+            </label>
+          </div>
         </div>
 
         {(["level_test", "checkpoint_mock", "group2_drill"] as const).map((groupMode) => {
@@ -227,7 +239,20 @@ export default function TestsPage() {
           <div className="text-xs font-bold text-teal-700">{activePack.id}</div>
           <h1 className="text-base font-extrabold text-slate-900">{activePack.title}</h1>
         </div>
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-2.5">
+          {!submitted && (
+            <button
+              type="button"
+              onClick={() => setInstantLearnMode((v) => !v)}
+              className={`rounded-lg border px-2.5 py-1.5 text-xs font-semibold ${
+                instantLearnMode
+                  ? "border-teal-300 bg-teal-50 text-teal-800"
+                  : "border-slate-300 bg-slate-50 text-slate-700"
+              }`}
+            >
+              {instantLearnMode ? "Instant Feedback: ON" : "Exam Mode: Reveal at End"}
+            </button>
+          )}
           <div className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-mono font-bold text-amber-300">
             <Timer className="h-4 w-4" />
             {formatTimer(secondsLeft)}
@@ -311,9 +336,14 @@ export default function TestsPage() {
                 lang={lang}
                 selectedOption={answers[currentQuestion.questionId]}
                 onSelect={(opt) =>
-                  setAnswers((prev) => ({ ...prev, [currentQuestion.questionId]: opt }))
+                  setAnswers((prev) =>
+                    instantLearnMode && prev[currentQuestion.questionId]
+                      ? prev
+                      : { ...prev, [currentQuestion.questionId]: opt }
+                  )
                 }
                 showAnswerFeedback={false}
+                instantFeedback={instantLearnMode}
               />
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <button
@@ -370,7 +400,7 @@ export default function TestsPage() {
               const isMarked = Boolean(marked[q.questionId]);
               const isCurr = idx === currentIdx && !submitted;
               let cls = "border-slate-200 bg-slate-50 text-slate-700";
-              if (submitted) {
+              if (submitted || (instantLearnMode && answered)) {
                 cls =
                   answers[q.questionId] === q.correctOptionId
                     ? "border-emerald-500 bg-emerald-100 text-emerald-900"
